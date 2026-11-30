@@ -1,0 +1,21 @@
+{
+  "model": "two_head_masked",
+  "init_seed": 404,
+  "epochs_completed": 20,
+  "best_epoch": 10,
+  "best_val_acc": 0.6723826714801444,
+  "architecture": {
+    "architecture": "two_head_masked",
+    "transformer_layers": 2,
+    "total_attention_heads": 3,
+    "learned_heads": 2,
+    "mask_guided_heads": 1,
+    "embedding_dim": 128,
+    "transformer_output_shape": "(B, 36, 128)",
+    "cnn_input_shape": "(B, 128, 6, 6)",
+    "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+    "trainable_parameters": 477154,
+    "mask_buffer_parameters": 16384,
+    "total_buffer_elements": 16578
+  }
+}

@@ -1,0 +1,8 @@
+test_index,image,baseline_iou,alignment_iou,rule
+0,keeshond_101.jpg,0.23076923076923078,0.375,first five split-order examples
+1,boxer_65.jpg,0.0,0.0,first five split-order examples
+2,Birman_136.jpg,0.5714285714285714,0.375,first five split-order examples
+3,saint_bernard_124.jpg,0.25,0.46153846153846156,first five split-order examples
+4,British_Shorthair_114.jpg,0.4722222222222222,0.4722222222222222,first five split-order examples
+12,miniature_pinscher_76.jpg,0.0,0.0,lowest supervised IoU
+16,scottish_terrier_18.jpg,0.08333333333333333,1.0,highest supervised IoU

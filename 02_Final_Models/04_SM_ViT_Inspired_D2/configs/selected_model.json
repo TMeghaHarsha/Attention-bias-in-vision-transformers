@@ -1,0 +1,21 @@
+{
+  "model": "sm_vit_inspired_d2",
+  "input_size": 96,
+  "patch_size": 16,
+  "tokens": 36,
+  "embedding_dim": 128,
+  "transformer_layers": 2,
+  "attention_heads_per_layer": 2,
+  "saliency_source": "U2-Net generated from RGB image",
+  "pixel_to_patch_aggregation": "mean pool to 6x6",
+  "query_dependent_saliency_bias_coefficient": 0.3,
+  "bias_location": "attention scores before Softmax",
+  "classification_loss": "cross entropy",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "selected_checkpoint": "results/checkpoints/best_validation.pt",
+  "trimap_used_for_model_input": false
+}

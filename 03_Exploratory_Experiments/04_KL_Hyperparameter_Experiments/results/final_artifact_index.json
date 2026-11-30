@@ -1,0 +1,26 @@
+{
+  "canonical_report": "FINAL_CONFIRMATION_REPORT.md",
+  "canonical_consolidated_table": "tables/consolidated_confirmation_results_same_protocol.csv",
+  "canonical_paired_seed_analysis": "tables/paired_seed_comparisons_same_protocol.csv",
+  "fresh_reevaluation": [
+    "tables/protocol_matched_full_test_classification.csv",
+    "tables/protocol_matched_full_test_localization.csv",
+    "tables/protocol_matched_full_test_per_image.csv",
+    "tables/protocol_matched_full_test_validation_thresholds.json",
+    "tables/protocol_matched_full_test_metadata.json"
+  ],
+  "note": "Use only the three canonical artifacts above for final reporting. Intermediate drafts are retained for traceability.",
+  "superseded_intermediate_files": [
+    "tables/consolidated_confirmation_results.csv (omitted lambda=0.50)",
+    "tables/consolidated_confirmation_results_final.csv (missing IoU-change columns)",
+    "tables/consolidated_confirmation_results_verified.csv (prior saved evaluations; superseded by centralized reevaluation)",
+    "tables/paired_seed_comparisons.csv",
+    "tables/paired_seed_comparisons_final.csv",
+    "tables/paired_seed_comparisons_verified.csv",
+    "confirmation_report.md",
+    "confirmation_report_final.md",
+    "confirmation_report_verified.md",
+    "confirmation_report_same_protocol.md",
+    "config/result_artifact_index.json (earlier draft index)"
+  ]
+}

@@ -1,0 +1,45 @@
+data:
+  images_dir: "data/raw/images"
+  trimaps_dir: "data/annotations/trimaps"
+  train_frac: 0.70
+  val_frac: 0.15
+  test_frac: 0.15
+  seed: 42
+
+model:
+  img_size: 96
+  patch_size: 16
+  in_chans: 3
+  embed_dim: 128
+  num_layers: 2
+  num_heads: 2
+  mlp_dim: 256
+  dropout: 0.1
+  num_classes: 2
+  fixed_head_seed: 0
+
+training:
+  batch_size: 64
+  epochs: 20
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  mask_loss_weight: 0.0
+  num_workers: 0
+
+evaluation:
+  conditions:
+    - baseline
+    - masked_trimap
+    - masked_uniform
+    - head1_only
+    - head2_only
+  num_pinned_images: 6
+
+paths:
+  run_root: "results/masking/runs"
+  checkpoint_dir: "checkpoints"
+
+outputs:
+  run_dir: results/masking
+  checkpoint_dir: checkpoints/phase1_masking
+  metrics_file: metrics.json

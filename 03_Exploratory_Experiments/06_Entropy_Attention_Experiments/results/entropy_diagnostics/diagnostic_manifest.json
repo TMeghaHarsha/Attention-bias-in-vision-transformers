@@ -1,0 +1,82 @@
+{
+  "checkpoint": "experiment_A_lambda_alignment\\checkpoints\\reference_baseline_seed42\\best_validation.pt",
+  "checkpoint_sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+  "validation_n": 1112,
+  "queries_per_layer_head": 40032,
+  "trimap_used_only_for_diagnostic": true,
+  "known_pixels": {
+    "foreground": 1,
+    "background": 2,
+    "uncertain_excluded": 3
+  },
+  "summary": [
+    {
+      "layer": 1,
+      "head": 1,
+      "entropy_mean": 3.5318793052082342,
+      "entropy_sd": 0.0685607974762305,
+      "foreground_entropy_mean": 3.5344669527339208,
+      "background_entropy_mean": 3.5304524958463337,
+      "foreground_minus_background": 0.004014456887587059,
+      "spearman_occupancy_entropy": 0.010155024693965233,
+      "spearman_p": 0.04222215229064446,
+      "point_biserial_fg_entropy": 0.027991792945384064,
+      "point_biserial_p": 2.1411628309521123e-08,
+      "inverse_entropy_fg_auc": 0.5016917250979459,
+      "n_known_queries": 40013,
+      "n_fg": 14156,
+      "n_bg": 25857
+    },
+    {
+      "layer": 1,
+      "head": 2,
+      "entropy_mean": 3.5284431696140603,
+      "entropy_sd": 0.09223523227449072,
+      "foreground_entropy_mean": 3.5396971220887963,
+      "background_entropy_mean": 3.522257118457089,
+      "foreground_minus_background": 0.017440003631707057,
+      "spearman_occupancy_entropy": 0.012060319649603968,
+      "spearman_p": 0.01584491868568183,
+      "point_biserial_fg_entropy": 0.0903905689520143,
+      "point_biserial_p": 2.3154877806144912e-73,
+      "inverse_entropy_fg_auc": 0.4970945234436148,
+      "n_known_queries": 40013,
+      "n_fg": 14156,
+      "n_bg": 25857
+    },
+    {
+      "layer": 2,
+      "head": 1,
+      "entropy_mean": 3.2965559913850515,
+      "entropy_sd": 0.2298231168116339,
+      "foreground_entropy_mean": 3.2983439844201667,
+      "background_entropy_mean": 3.295618820292779,
+      "foreground_minus_background": 0.002725164127387547,
+      "spearman_occupancy_entropy": 0.006381076737389174,
+      "spearman_p": 0.20181562848715165,
+      "point_biserial_fg_entropy": 0.005669292533982264,
+      "point_biserial_p": 0.25678765698503664,
+      "inverse_entropy_fg_auc": 0.5081982846447077,
+      "n_known_queries": 40013,
+      "n_fg": 14156,
+      "n_bg": 25857
+    },
+    {
+      "layer": 2,
+      "head": 2,
+      "entropy_mean": 3.405846586693629,
+      "entropy_sd": 0.1212776212694056,
+      "foreground_entropy_mean": 3.4171202733679054,
+      "background_entropy_mean": 3.3996502199891077,
+      "foreground_minus_background": 0.0174700533787977,
+      "spearman_occupancy_entropy": 0.11044087333519723,
+      "spearman_p": 8.564571745141117e-109,
+      "point_biserial_fg_entropy": 0.068866332187357,
+      "point_biserial_p": 2.8693997475435374e-43,
+      "inverse_entropy_fg_auc": 0.4571610086156146,
+      "n_known_queries": 40013,
+      "n_fg": 14156,
+      "n_bg": 25857
+    }
+  ]
+}

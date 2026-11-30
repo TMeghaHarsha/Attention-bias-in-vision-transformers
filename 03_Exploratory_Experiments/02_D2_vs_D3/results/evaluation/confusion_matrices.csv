@@ -1,0 +1,7 @@
+model,true_label,pred_cat,pred_dog
+baseline,cat,169,192
+baseline,dog,137,616
+masked_uniform_lambda_0.40,cat,152,209
+masked_uniform_lambda_0.40,dog,114,639
+masked_trimap_lambda_0.40,cat,183,178
+masked_trimap_lambda_0.40,dog,135,618

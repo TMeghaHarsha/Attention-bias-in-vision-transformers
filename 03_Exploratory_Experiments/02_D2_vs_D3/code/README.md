@@ -1,0 +1,1 @@
+# D2 vs D3 source files`nThese are original experiment scripts retained with the experiment. Review each script configuration before execution; data and legacy output paths are documented in the top-level experiment README.

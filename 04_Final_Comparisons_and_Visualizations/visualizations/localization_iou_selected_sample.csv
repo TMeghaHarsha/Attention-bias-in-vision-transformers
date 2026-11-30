@@ -1,0 +1,11 @@
+image_id,model,method,threshold,foreground_iou,trimap_boundary_excluded
+boxer_47,Ordinary D2 Baseline,attention,0.2,0.46423020287958117,True
+boxer_47,Ordinary D2 Baseline,ss_gradcam_post_attention,0.2,0.13090477380654836,True
+boxer_47,Fixed Mask-Guided D2,attention,0.2,0.5195101302599426,True
+boxer_47,Fixed Mask-Guided D2,ss_gradcam_post_attention,0.2,0.4576775905696476,True
+boxer_47,KL-Alignment D2 (λ = 0.40),attention,0.2,0.46431393948517236,True
+boxer_47,KL-Alignment D2 (λ = 0.40),ss_gradcam_post_attention,0.2,0.5056134527615747,True
+boxer_47,SM-ViT-Inspired D2,attention,0.2,0.6996967995508141,True
+boxer_47,SM-ViT-Inspired D2,ss_gradcam_post_attention,0.2,0.19428133775848863,True
+boxer_47,Multi-Task Segmentation + Classification D2,attention,0.2,0.24672204497704459,True
+boxer_47,Multi-Task Segmentation + Classification D2,ss_gradcam_post_attention,0.2,0.057426472946534524,True

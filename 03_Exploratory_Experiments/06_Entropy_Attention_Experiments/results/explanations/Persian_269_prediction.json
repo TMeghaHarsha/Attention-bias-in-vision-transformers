@@ -1,0 +1,12 @@
+{
+  "model": "IEA-D2",
+  "seed": 42,
+  "image_id": "Persian_269",
+  "true_label": 0,
+  "predicted_label": 0,
+  "confidence": 0.5524938106536865,
+  "cat_probability": 0.5524938106536865,
+  "dog_probability": 0.4475061893463135,
+  "correct": true,
+  "checkpoint_epoch": 20
+}

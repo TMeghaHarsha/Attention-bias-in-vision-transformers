@@ -1,0 +1,5 @@
+"method","sample_id","target_class","insertion_auc","deletion_auc","forward_passes","baseline","score"
+"Integrated Gradients (16 steps)","Abyssinian_1","0","0.9053889542507628","-0.10662856092676522","26","zero in ImageNet-normalized input space","target class logit"
+"VX-CODE (classifier adaptation)","Abyssinian_1","0","0.3106925314447532","0.741658298143496","26","zero in ImageNet-normalized input space","target class logit"
+"Integrated Gradients (16 steps)","american_bulldog_104","1","-0.3116223451991875","-0.5020069281260172","26","zero in ImageNet-normalized input space","target class logit"
+"VX-CODE (classifier adaptation)","american_bulldog_104","1","0.154426958411932","-1.132967535406351","26","zero in ImageNet-normalized input space","target class logit"

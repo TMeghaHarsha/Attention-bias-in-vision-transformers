@@ -1,0 +1,50 @@
+{
+  "seed": 44,
+  "checkpoint_epoch": 15,
+  "validation_n": 1112,
+  "selection_rule": "for each normalized bilinear-upsampled 96x96 key-mass map, choose threshold in 0..1 by maximum pixel foreground IoU over trimap labels 1/2; exclude label 3; ties choose lower threshold",
+  "pre_entropy": {
+    "layer1_head1": {
+      "threshold": 0.03,
+      "validation_iou": 0.3451193471597551
+    },
+    "layer1_head2": {
+      "threshold": 0.02,
+      "validation_iou": 0.35217285892006067
+    },
+    "layer2_head1": {
+      "threshold": 0.03,
+      "validation_iou": 0.3460019690115093
+    },
+    "layer2_head2": {
+      "threshold": 0.02,
+      "validation_iou": 0.3445256497207072
+    },
+    "all_heads_mean": {
+      "threshold": 0.03,
+      "validation_iou": 0.34958934576086886
+    }
+  },
+  "post_entropy": {
+    "layer1_head1": {
+      "threshold": 0.04,
+      "validation_iou": 0.34379611084817296
+    },
+    "layer1_head2": {
+      "threshold": 0.03,
+      "validation_iou": 0.34992623507844184
+    },
+    "layer2_head1": {
+      "threshold": 0.01,
+      "validation_iou": 0.3431701678850139
+    },
+    "layer2_head2": {
+      "threshold": 0.02,
+      "validation_iou": 0.3439665493134936
+    },
+    "all_heads_mean": {
+      "threshold": 0.04,
+      "validation_iou": 0.3463338618029182
+    }
+  }
+}

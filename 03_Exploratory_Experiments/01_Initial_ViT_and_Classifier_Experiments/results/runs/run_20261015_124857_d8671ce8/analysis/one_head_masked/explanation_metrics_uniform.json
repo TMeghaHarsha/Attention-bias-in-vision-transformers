@@ -1,0 +1,56 @@
+{
+  "attention": {
+    "foreground_ratio_mean": 0.29581878212203777,
+    "foreground_ratio_std": 0.17920379133607642,
+    "iou_mean": 0.1685033601858898,
+    "iou_std": 0.17674445686409349,
+    "overlap_precision_mean": 0.2977777777777777,
+    "overlap_recall_mean": 0.2558052514865595,
+    "num_samples": 100
+  },
+  "rollout": {
+    "foreground_ratio_mean": 0.29285763218712596,
+    "foreground_ratio_std": 0.22085733718357592,
+    "iou_mean": 0.15458483312222543,
+    "iou_std": 0.17451671181830838,
+    "overlap_precision_mean": 0.2788888888888888,
+    "overlap_recall_mean": 0.2362118042990721,
+    "num_samples": 100
+  },
+  "pre_value_gradcam": {
+    "foreground_ratio_mean": 0.29732243230488425,
+    "foreground_ratio_std": 0.2246306751293929,
+    "iou_mean": 0.17531630868776812,
+    "iou_std": 0.14590900030251186,
+    "overlap_precision_mean": 0.3086111111111111,
+    "overlap_recall_mean": 0.29738483938232385,
+    "num_samples": 100
+  },
+  "pre_layer_gradcam": {
+    "foreground_ratio_mean": 0.2759660613891196,
+    "foreground_ratio_std": 0.273408769486989,
+    "iou_mean": 0.19508393084147221,
+    "iou_std": 0.18378789364588113,
+    "overlap_precision_mean": 0.26361111111111113,
+    "overlap_recall_mean": 0.5272733918128656,
+    "num_samples": 100
+  },
+  "post_gradcam": {
+    "foreground_ratio_mean": 0.21177819019888028,
+    "foreground_ratio_std": 0.277511031141326,
+    "iou_mean": 0.15213910064549452,
+    "iou_std": 0.18057744135355885,
+    "overlap_precision_mean": 0.21805555555555556,
+    "overlap_recall_mean": 0.37378319573443414,
+    "num_samples": 100
+  },
+  "integrated_gradients": {
+    "foreground_ratio_mean": 0.3209481841835802,
+    "foreground_ratio_std": 0.17757977405639705,
+    "iou_mean": 0.2437403926124901,
+    "iou_std": 0.1533613857325623,
+    "overlap_precision_mean": 0.4244444444444445,
+    "overlap_recall_mean": 0.3883719944915766,
+    "num_samples": 100
+  }
+}

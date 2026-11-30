@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "u2net.pth",
+    "source": "weights/u2net/u2net.pth (external to Submission)",
+    "status": "downloaded in the project workspace; not copied into Submission",
+    "bytes": 176290937,
+    "sha256": "10025a17f49cd3208afc342b589890e402ee63123d6f2d289a4a0903695cce58",
+    "use": "U2-Net saliency generation for Model 04"
+  },
+  {
+    "filename": "ViT-B_16.npz",
+    "source": "weights/sm_vit/ViT-B_16.npz (external to Submission)",
+    "status": "downloaded and inspected in the project workspace; not used to initialize the D2 adaptation and not copied into Submission",
+    "bytes": 412815506,
+    "sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d"
+  },
+  {
+    "filename": "smvit_stanford_dogs.bin",
+    "source": "official link recorded in prior project metadata",
+    "status": "not available; download returned HTTP 401"
+  }
+]

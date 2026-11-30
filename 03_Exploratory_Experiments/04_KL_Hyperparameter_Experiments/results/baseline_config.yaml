@@ -1,0 +1,41 @@
+architecture: two_head_masked
+learned_heads_per_layer: 2
+mask_guided_heads_per_layer: 1
+layers: 2
+embed_dim: 128
+head_dim: 64
+image_size: 96
+patch_size: 16
+tokens: 36
+split:
+  fractions:
+  - 0.7
+  - 0.15
+  - 0.15
+  seed: 42
+optimizer: AdamW
+lr: 0.0001
+weight_decay: 0.0001
+scheduler: CosineAnnealingLR
+batch_size: 64
+epochs: 20
+training_seeds:
+- 42
+- 43
+- 44
+lambda_sweep:
+- 0.0
+- 0.05
+- 0.1
+- 0.2
+checkpoint_selection: best validation accuracy under Masked + Uniform; final epoch
+  retained
+primary_inference: Masked + Uniform
+train_mask: normalized foreground occupancy distribution supplied to existing fixed
+  head
+auxiliary: KL(mask-guided target || each learnable head), target detached
+eps: 1.0e-08
+lambda_selection: highest validation learned_mean IoU among lambdas with validation
+  accuracy no more than 3 percentage points below matched baseline; otherwise highest
+  IoU
+lambda: 0.0

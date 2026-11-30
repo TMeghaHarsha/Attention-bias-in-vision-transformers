@@ -1,0 +1,1 @@
+# Entropy-attention results`n`nThis is the separate exploratory direction. Raw maps, selected checkpoints, training histories, localization/faithfulness metrics and figures remain under this folder; the six-model comparison is not the five-model final comparison.

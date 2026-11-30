@@ -1,0 +1,18 @@
+{
+  "sha256_field": "initial_patch_embedding_sha256",
+  "matched_by_seed": {
+    "42": {
+      "baseline": "46d4c8cd9938b54f0b6d2b3411f4c5707f05f42de815b0733a3ce46a6ff0f94b",
+      "alignment": "46d4c8cd9938b54f0b6d2b3411f4c5707f05f42de815b0733a3ce46a6ff0f94b"
+    },
+    "43": {
+      "baseline": "b2f473c5efcde0bdff33be5ba3c00f396cf84496def251aaf3a76339bfa4e925",
+      "alignment": "b2f473c5efcde0bdff33be5ba3c00f396cf84496def251aaf3a76339bfa4e925"
+    },
+    "44": {
+      "baseline": "035ae90ec26a8972c41fe7a179bf213e795280ad41188896b0bb62b2c112944d",
+      "alignment": "035ae90ec26a8972c41fe7a179bf213e795280ad41188896b0bb62b2c112944d"
+    }
+  },
+  "all_pairs_match": true
+}

@@ -1,0 +1,6 @@
+{
+  "historical_R1_seed": 42,
+  "historical_R2_selected_seed": 45,
+  "new_model_seed_policy": "matched seeds to be frozen before pilot/final training",
+  "split_seed": 42
+}

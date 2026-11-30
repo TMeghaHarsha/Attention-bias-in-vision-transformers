@@ -1,0 +1,10 @@
+{
+  "seeds": [42, 43, 44],
+  "same_shaped_shared_state_tensors": 63,
+  "same_shaped_tensors_identical_after_copy": 63,
+  "architecture_specific_output_projection_tensors": 2,
+  "output_projection_rule": "copy baseline learned-head columns; zero initialize extra fixed-head columns",
+  "verified": true,
+  "preliminary_run": "experiment_B_validation_faithfulness_20261028_01",
+  "preliminary_run_status": "superseded because only patch embedding, not all shared tensors, was initially matched"
+}

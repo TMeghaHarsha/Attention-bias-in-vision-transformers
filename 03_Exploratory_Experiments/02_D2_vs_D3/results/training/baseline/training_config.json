@@ -1,0 +1,46 @@
+{
+  "arm": "baseline",
+  "architecture": "two_head_baseline",
+  "seed": 42,
+  "epochs_completed": 20,
+  "best_epoch": 20,
+  "best_validation_accuracy": 0.7311151079136691,
+  "training_seconds": 616.6230454000179,
+  "lambda": 0.0,
+  "train_fixed_head_target": "none",
+  "validation_inference_mask": "none",
+  "initial_patch_embedding_sha256": "46d4c8cd9938b54f0b6d2b3411f4c5707f05f42de815b0733a3ce46a6ff0f94b",
+  "matched_initialization": {
+    "shared_tensor_count": 0,
+    "projection_mapping": "ordinary baseline initialization; training RNG reset after initialization"
+  },
+  "mask_head_buffers_unchanged": null,
+  "checkpoint_epochs": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "optimizer_state_saved": true,
+  "image_size": 96,
+  "patch_size": 16,
+  "patch_grid": [
+    6,
+    6
+  ],
+  "split_sha256": "97bca0e839aaa5cfc2e20ba7e09718d16eced2722019111bb521df437059dec2",
+  "split_counts": {
+    "train": 5164,
+    "validation": 1112,
+    "test": 1114
+  },
+  "total_loss": "cross_entropy",
+  "kl_direction": null,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "epochs": 20,
+  "batch_size": 64,
+  "scheduler": "CosineAnnealingLR(T_max=20)",
+  "class_balancing": "none"
+}

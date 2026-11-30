@@ -1,0 +1,8 @@
+Method,Original model type,ViT compatibility,Adaptation required,Implemented
+Existing Grad-CAM,Classifier/CNN,Direct via existing post-token feature,No,Yes reused
+Grad-CAM++,CNN classifier,Spatial-token map before CNN head,Token layer in place of convolutional layer,Yes
+SS-Grad-CAM,Object detector with box-specific score,Spatial map formula applies to feature grid,Explicit class logit replaces box score,Yes classifier adaptation
+SS-Grad-CAM++,Object detector with box-specific score,Spatial map formula applies to feature grid,Explicit class logit replaces box score,Yes classifier adaptation
+Integrated Gradients,General differentiable model,Direct,No,Yes
+VX-CODE,Faster R-CNN or DETR object detector,Not direct,Target-logit coalition reward and restricted candidates,Yes classifier adaptation
+Attention rollout,Vision Transformer attention,Attention propagation only; not class-specific,Class-specific interpretation unavailable,Inspected but not added

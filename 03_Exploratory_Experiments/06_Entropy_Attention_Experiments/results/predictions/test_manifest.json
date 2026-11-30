@@ -1,0 +1,11 @@
+{
+  "test_n": 1114,
+  "seeds_evaluated": [
+    42,
+    43,
+    44
+  ],
+  "validation_thresholds_frozen_before_test": true,
+  "trimaps_used_only_for_evaluation": true,
+  "ordinary_baseline_reference_sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4"
+}

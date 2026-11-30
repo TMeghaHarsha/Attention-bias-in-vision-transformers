@@ -1,0 +1,45 @@
+model:
+  cnn_hidden_dim: 64
+  dropout: 0.1
+  embed_dim: 128
+  head_dim: 64
+  img_size: 96
+  in_chans: 3
+  mlp_dim: 256
+  num_classes: 2
+  num_layers: 2
+  patch_size: 16
+seed: 42
+training:
+  batch_size: 64
+  epochs: 20
+  optimizer: AdamW
+  lr: 0.0001
+  weight_decay: 0.0001
+  scheduler: CosineAnnealingLR
+  num_workers: 0
+  checkpoint_selection: highest validation accuracy
+split:
+  train: 0.7
+  validation: 0.15
+  test: 0.15
+  seed: 42
+preprocessing:
+  image_size: 96
+  patch_size: 16
+  normalization_mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  normalization_std:
+  - 0.229
+  - 0.224
+  - 0.225
+  trimap_foreground_value: 1
+  other_trimap_values: background/boundary
+  patch_mask: mean occupancy per patch
+  augmentation: one cached random horizontal flip and color jitter per training image;
+    validation/test resize only
+lambda: 0.1
+auxiliary_loss: negative mean log foreground attention mass over layers, learned heads
+  and queries

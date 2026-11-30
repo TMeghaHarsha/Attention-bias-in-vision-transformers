@@ -1,0 +1,23 @@
+{
+  "training_runs": 15,
+  "training_epochs_each": 20,
+  "matched_patch_embed_hashes": true,
+  "matched_shared_initializations": true,
+  "same_shaped_shared_state_tensors_identical_per_seed": 63,
+  "output_projection_mapping": "baseline learned columns copied; extra mask-head columns zero",
+  "all_runs_completed": true,
+  "corrected_split_group_audit": "pass",
+  "trimap_separate_in_sweep_tables": true,
+  "explanation_test_images": 100,
+  "explanation_validation_images": 40,
+  "random_faithfulness_control": true,
+  "trimap_faithfulness_run": "not completed; disclosed in report",
+  "report_pdf_pages": 33,
+  "report_pdf_text_chars": 18574,
+  "report_pdf_readable": true,
+  "checkpoint_files": 108,
+  "checkpoint_hashes_recorded": 108,
+  "source_snapshots": 10,
+  "source_hashes_recorded": 10,
+  "report_figures_referenced": 15
+}

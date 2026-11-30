@@ -1,0 +1,38 @@
+{
+  "config": {
+    "name": "depth3_baseline",
+    "depth": 3,
+    "masked": false,
+    "seed": 3101
+  },
+  "epochs_completed": 20,
+  "best_epoch": 15,
+  "best_validation_accuracy": 0.7102888086642599,
+  "loaded_pretrained_or_resumed_checkpoint": false,
+  "initial_patch_weight_sha256": "3e7ebc154b8f1868703127f43de59a24e42a9c0d870e8d52ae5dbd7d290b0059",
+  "final_patch_weight_sha256": "9b84d6580bae09104b7b4348c5a5f82d7e4a24b2d269f0ff110d6c49879e6165",
+  "best_patch_weight_sha256": "d7885e39de54d27b249cbba5132994eaed0c2d8dc9bb3f0c63c2715bb74f11d8",
+  "architecture": {
+    "architecture": "depth3_baseline",
+    "transformer_layers": 3,
+    "total_attention_heads": 2,
+    "learned_heads": 2,
+    "mask_guided_heads": 0,
+    "embedding_dim": 128,
+    "transformer_output_shape": "(B, 36, 128)",
+    "cnn_input_shape": "(B, 128, 6, 6)",
+    "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+    "trainable_parameters": 593250,
+    "mask_buffer_parameters": 0,
+    "total_buffer_elements": 194
+  },
+  "training_seconds": 282.1219062805176,
+  "checkpoints": {
+    "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_05.pt",
+    "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_10.pt",
+    "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_15.pt",
+    "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_20.pt",
+    "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\final_epoch_20.pt",
+    "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\best_validation.pt"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "phase": "next_research_phase_training_evaluation_and_reporting",
+  "date": "2026-11-11",
+  "status": "weights and saliency generation complete; six new D2 runs plus preserved pilot complete; five checkpoints evaluated on held-out test; fixed-five explanations and metrics complete; final report prepared",
+  "split": "authoritative Experiment A/G frozen IDs",
+  "new_models": {
+    "salient_guided_d2": "SM-ViT-inspired D2 adaptation trained 20 epochs, seed 42; official Stanford Dogs SM-ViT checkpoint unavailable (HTTP 401); official ImageNet21k NPZ inspected but not used to initialize D2",
+    "multitask_d2": "preserved 20-epoch seed-42 pilot plus lambda 0.1, 0.25, 1.0 runs and boundary-exclusion lambda 0.5 run; all validation selection; boundary-exclusion run not test-evaluated",
+    "attention_bias_d2": "beta=0.5 both Transformer layers, seed 42, 20 epochs; initial setting only, no beta/layer sweep"
+  },
+  "references": {
+    "ordinary_seed42_best": {
+      "path": "C:\\Users\\thota\\Desktop\\BTP A\\experiment_A_lambda_alignment\\checkpoints\\reference_baseline_seed42\\best_validation.pt",
+      "sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+      "bytes": 1868056
+    },
+    "masked_uniform_lambda040_seed45_best": {
+      "path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_G_lambda_final_confirmation_20261029_01\\checkpoints\\lambda_0p40_seed45\\best_validation.pt",
+      "sha256": "6f21e00f33423a2552ec0e0024b0a25134c6ba739fafea4ef577291a980de37c",
+      "bytes": 1999906
+    }
+  },
+  "smoke_checks": {
+    "new_model_forward_backward": true,
+    "ss_gradcam_and_hirescam_new_models": true,
+    "ss_gradcam_and_hirescam_reference_models": true,
+    "experiment_C_pytest": "3 passed",
+    "new_model_checkpoint_roundtrip": true,
+    "all_five_models_ss_gradcam_hirescam": true
+  },
+  "blockers": [
+    "official SM-ViT ViT pretrained weights missing",
+    "official Stanford Dogs SM-ViT checkpoint URL returned HTTP 401",
+    "three-seed confirmation and attention beta/layer ablations incomplete",
+    "full-test localization/faithfulness not run; fixed five only",
+    "GPU memory and MAC/FLOP unavailable on CPU setup",
+    "IEA-D2 entropy hypothesis not supported by baseline diagnostic; result archived as objective negative localization finding",
+    "pilot sensitivity and differentiable gate ablation limited to two epochs",
+    "advisor transcript not included in the project archive; implementation follows the documented specification"
+  ],
+  "no_training_performed": false,
+  "multitask_pilot": {
+    "best_epoch": 18,
+    "best_validation_accuracy": 0.7212230215827338,
+    "validation_foreground_iou_at_best_epoch": 0.5296981441618497,
+    "final_epoch_validation_accuracy": 0.7203237410071942,
+    "final_epoch_validation_foreground_iou": 0.5300884057478433,
+    "parameters_total": 534755,
+    "parameters_trainable": 534755,
+    "training_seconds": 1065.7090122999944,
+    "test_evaluated": false,
+    "best_checkpoint": {
+      "sha256": "4de1418a0d591d875744191fb82731d893aedf0bc47130a3aef84410837d22b7",
+      "bytes": 6499709
+    },
+    "final_checkpoint": {
+      "sha256": "62df124c22771ebd162d0da23df144336c8fadd898afd3eba942156ff8989749",
+      "bytes": 6497784
+    }
+  },
+  "no_test_evaluation": false,
+  "multitask_pilot_status": "20 epochs complete, validation only",
+  "saliency_dependent_pilots": "blocked: official U2-Net weights absent",
+  "test_set_accessed_for_new_models": true,
+  "training_performed": "six new runs plus preserved pilot; five trained/reference checkpoints evaluated once on held-out test",
+  "weights": {
+    "u2net_path": "weights/u2net/u2net.pth",
+    "u2net_bytes": 176290937,
+    "u2net_sha256": "10025a17f49cd3208afc342b589890e402ee63123d6f2d289a4a0903695cce58",
+    "sm_vit_imagenet21k_npz_path": "weights/sm_vit/ViT-B_16.npz",
+    "sm_vit_imagenet21k_npz_bytes": 412815506,
+    "sm_vit_imagenet21k_npz_sha256": "ac7478131e1b77e5c2f0225849730bd19ee89cfffe600c2dfd2272b34a50a43d",
+    "stanford_dogs_checkpoint": "blocked: HTTP 401"
+  },
+  "saliency": {
+    "manifest": "results/next_research_phase/saliency_maps/saliency_manifest.json",
+    "frozen_images": 7390,
+    "successful": 7390,
+    "failed": 0,
+    "ground_truth_used": false
+  },
+  "completed_next_phase_training_runs": 7,
+  "new_training_runs": 6,
+  "test_evaluated_checkpoint_count": 5,
+  "test_images_per_checkpoint": 1114,
+  "test_predictions_rows": 5570,
+  "test_evaluation_protocol": "one-time held-out evaluation after validation checkpoint selection; boundary-exclusion validation-only ablation excluded",
+  "explanations": {
+    "fixed_test_samples": 5,
+    "model_count": 5,
+    "ss_gradcam_and_hirescam": true,
+    "localization_rows": 130,
+    "faithfulness_curves": 100,
+    "faithfulness_points": 3700
+  },
+  "limitations": [
+    "No GPU available; all training and inference ran on CPU.",
+    "Three-seed confirmation not completed.",
+    "Attention beta grid and layer-placement ablations not completed.",
+    "Official Stanford Dogs SM-ViT checkpoint download returned HTTP 401; no official-checkpoint SM-ViT training.",
+    "Localization and insertion/deletion evaluation covers five fixed test examples only, not the full test split.",
+    "MAC/FLOP and GPU-memory measurements unavailable.",
+    "Bootstrap intervals are conditional on trained checkpoints and do not represent variation across training seeds."
+  ],
+  "final_model_experiment": "inverse-entropy attention scaling complete; three matched seeds; five IEA/baseline full-test diagnostic outputs; six-model comparison updated",
+  "entropy_attention_manifest": "results/next_research_phase/entropy_attention/reproducibility_manifest.json",
+  "entropy_attention_test_evaluations": {
+    "selected_IEA_checkpoints": 3,
+    "test_images_per_checkpoint": 1114,
+    "baseline_attention_diagnostic_images": 1114,
+    "threshold_selection_split": "validation only",
+    "ground_truth_masks_as_model_input": false
+  }
+}

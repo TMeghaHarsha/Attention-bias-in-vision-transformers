@@ -1,0 +1,6 @@
+order,sample_id,ground_truth,selection_stratum
+1,Abyssinian_124,0,correct cat
+2,Abyssinian_101,0,misclassified cat
+3,american_bulldog_10,1,correct dog
+4,american_bulldog_118,1,misclassified dog
+5,Abyssinian_107,0,additional: first unused test ID in ascending lexical order

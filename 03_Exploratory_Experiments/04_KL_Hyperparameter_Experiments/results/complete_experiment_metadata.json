@@ -1,0 +1,47 @@
+{
+  "deliverable": "Experiment A full comparison",
+  "dataset": "Oxford-IIIT Pets Cat vs Dog",
+  "split_seed": 42,
+  "split_counts": {
+    "train": 5173,
+    "validation": 1108,
+    "test": 1109
+  },
+  "training_masked_arms": {
+    "architecture": "two_head_masked",
+    "seed": 42,
+    "epochs": 20,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR",
+    "lambdas": [
+      0,
+      0.05,
+      0.1,
+      0.2
+    ]
+  },
+  "reference_baseline": {
+    "architecture": "two_head_baseline",
+    "source_run": "depth_experiment_20261018_123005_0db09034/depth2_baseline",
+    "seed": 2101,
+    "best_checkpoint_epoch": 15,
+    "copied_checkpoints": {
+      "best_validation.pt": "a86f384ba8e64bc31b511d607922ad1162d123176203651b13a387241d4e16bc",
+      "epoch_05.pt": "1bf9e3d4d7a15df7274270c9d7f6b03f79c24598d78a94ccf87a5377e84374fd",
+      "epoch_10.pt": "9d80416c3ed5466f9ba0db31e7595d6cd7b7584c2057e5bd69c43ba125a6aeb6",
+      "epoch_15.pt": "e4d41e98d4dca566d6044b5a049d4aea9c7a6a9d910c36968dab7185cbb6908c",
+      "epoch_20.pt": "57be072c635e8bcdc4fddf0fb8b416bf9da1a02db367d6e7e2e1e2fb7bea736d",
+      "final_epoch_20.pt": "52a87a92754ff4206e73c38ee9c253d28e0f46baadb326a64728e0b599b8bbfb"
+    }
+  },
+  "inference_conditions": {
+    "uniform": "uniform 1/36 per patch",
+    "trimap": "normalized ground-truth foreground occupancy; oracle diagnostic"
+  },
+  "checkpoint_selection": "best validation accuracy under uniform inference; test set never used for selection",
+  "replay_validation": "masked final weights at lambda .0/.05/.1/.2 were tensor-identical to prior run checkpoints where an exact prior checkpoint existed; epoch snapshots saved for progression",
+  "reference_pdf": "Latest BTP results.pdf; inspected actual 36-page file, using referenced layout pages 1-26"
+}

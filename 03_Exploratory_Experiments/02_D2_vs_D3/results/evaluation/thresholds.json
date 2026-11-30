@@ -1,0 +1,8 @@
+{
+  "baseline:attention": 0.4,
+  "masked_uniform_lambda_0.40:attention": 0.05,
+  "masked_trimap_lambda_0.40:attention": 0.4,
+  "baseline:ss_gradcam": 0.05,
+  "masked_uniform_lambda_0.40:ss_gradcam": 0.05,
+  "masked_trimap_lambda_0.40:ss_gradcam": 0.05
+}

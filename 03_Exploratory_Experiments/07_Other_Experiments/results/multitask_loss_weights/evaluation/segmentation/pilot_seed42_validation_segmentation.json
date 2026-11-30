@@ -1,0 +1,14 @@
+{
+  "run": "multitask_seed42",
+  "checkpoint": "results\\next_research_phase\\checkpoints\\multitask_vit\\best_validation.pt",
+  "epoch": 18,
+  "validation_foreground_iou": 0.5296981441618497,
+  "validation_background_iou": 0.7407230951668339,
+  "validation_mean_iou": 0.6352106196643418,
+  "validation_foreground_dice": 0.6925525093737774,
+  "validation_precision": 0.6461521380606258,
+  "validation_recall": 0.7461324992470353,
+  "validation_pixel_accuracy": 0.7993247003959333,
+  "boundary_excluded": false,
+  "threshold": 0.5
+}

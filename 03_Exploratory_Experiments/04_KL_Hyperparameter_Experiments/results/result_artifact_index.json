@@ -1,0 +1,24 @@
+{
+  "canonical_consolidated_table": "tables/consolidated_confirmation_results_verified.csv",
+  "canonical_paired_seed_analysis": "tables/paired_seed_comparisons_verified.csv",
+  "canonical_report": "confirmation_report_verified.md",
+  "superseded_quality_check_artifacts": [
+    {
+      "path": "tables/consolidated_confirmation_results.csv",
+      "status": "incomplete draft; omitted lambda=0.50"
+    },
+    {
+      "path": "tables/consolidated_confirmation_results_final.csv",
+      "status": "superseded draft; complete cells but lacked IoU change columns"
+    },
+    {
+      "path": "tables/paired_seed_comparisons.csv",
+      "status": "superseded draft"
+    },
+    {
+      "path": "tables/paired_seed_comparisons_final.csv",
+      "status": "superseded draft"
+    }
+  ],
+  "note": "Use only canonical paths above for reporting."
+}

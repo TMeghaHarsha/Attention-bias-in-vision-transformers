@@ -1,0 +1,22 @@
+{
+  "model": "attention_bias",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 64,
+  "lambda_seg": 0.5,
+  "ignore_boundary": false,
+  "beta": 0.5,
+  "bias_layers": [
+    0,
+    1
+  ],
+  "run_id": "attention_bias_beta0p5_both_seed42",
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "training_seconds": 1602.693474300002,
+  "best_epoch": 16,
+  "best_validation_accuracy": 0.7284172661870504,
+  "test_used": false
+}

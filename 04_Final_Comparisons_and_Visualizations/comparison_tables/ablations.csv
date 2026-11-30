@@ -1,0 +1,6 @@
+ablation,setting,validation_foreground_iou,validation_mean_iou,note
+multi-task lambda sweep,multitask_boundary_excluded_lam0p5_seed42,0.6162472770698876,0.6888948031682773,seed 42; validation only; historical .5 pilot preserved
+multi-task lambda sweep,multitask_lam0p1_seed42,0.5059824061758608,0.6148725820840159,seed 42; validation only; historical .5 pilot preserved
+multi-task lambda sweep,multitask_lam0p25_seed42,0.5173479271819883,0.6251549070829622,seed 42; validation only; historical .5 pilot preserved
+multi-task lambda sweep,multitask_lam1_seed42,0.5443769945273642,0.6459711200517642,seed 42; validation only; historical .5 pilot preserved
+multi-task lambda sweep,multitask_seed42,0.5296981441618497,0.6352106196643418,seed 42; validation only; historical .5 pilot preserved

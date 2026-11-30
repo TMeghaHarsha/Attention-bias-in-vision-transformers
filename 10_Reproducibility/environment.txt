@@ -1,0 +1,5 @@
+Python 3.12.14
+PyTorch 2.10.0+cpu
+Torchvision 0.25.0+cpu
+Platform Windows-11-10.0.26300-SP0
+Device CPU (cuda_available=False)

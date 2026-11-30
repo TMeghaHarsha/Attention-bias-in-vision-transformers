@@ -1,0 +1,369 @@
+run=depth_experiment_20261018_123005_0db09034 paired=7390 split=5173/1108/1109 device=cpu
+Caching compact datasets: image tensors plus patch/pixel masks only.
+[depth2_baseline] seed=2101 fresh_initialization=true initial_patch_digest=19fb51e4e02f35ff8a03c0db66e6d4282b79fc76b77cf49bf76772c2ecaa951f device=cpu
+[depth2_baseline] epoch 01/20 train_loss=0.6993 train_acc=0.5005 val_loss=0.6724 val_acc=0.5650
+[depth2_baseline] epoch 02/20 train_loss=0.6472 train_acc=0.6149 val_loss=0.6321 val_acc=0.6805
+[depth2_baseline] epoch 03/20 train_loss=0.6231 train_acc=0.6586 val_loss=0.6306 val_acc=0.6688
+[depth2_baseline] epoch 04/20 train_loss=0.6063 train_acc=0.6758 val_loss=0.6072 val_acc=0.6940
+[depth2_baseline] epoch 05/20 train_loss=0.5950 train_acc=0.6888 val_loss=0.6035 val_acc=0.6922
+[depth2_baseline] epoch 06/20 train_loss=0.5830 train_acc=0.7021 val_loss=0.5982 val_acc=0.6859
+[depth2_baseline] epoch 07/20 train_loss=0.5735 train_acc=0.7008 val_loss=0.5874 val_acc=0.6977
+[depth2_baseline] epoch 08/20 train_loss=0.5722 train_acc=0.7050 val_loss=0.5983 val_acc=0.6895
+[depth2_baseline] epoch 09/20 train_loss=0.5601 train_acc=0.7137 val_loss=0.5982 val_acc=0.6940
+[depth2_baseline] epoch 10/20 train_loss=0.5539 train_acc=0.7133 val_loss=0.5793 val_acc=0.6968
+[depth2_baseline] epoch 11/20 train_loss=0.5476 train_acc=0.7195 val_loss=0.5842 val_acc=0.7130
+[depth2_baseline] epoch 12/20 train_loss=0.5405 train_acc=0.7205 val_loss=0.5803 val_acc=0.6913
+[depth2_baseline] epoch 13/20 train_loss=0.5334 train_acc=0.7334 val_loss=0.5732 val_acc=0.7130
+[depth2_baseline] epoch 14/20 train_loss=0.5291 train_acc=0.7357 val_loss=0.5808 val_acc=0.7076
+[depth2_baseline] epoch 15/20 train_loss=0.5201 train_acc=0.7396 val_loss=0.5684 val_acc=0.7184
+[depth2_baseline] epoch 16/20 train_loss=0.5200 train_acc=0.7384 val_loss=0.5730 val_acc=0.7058
+[depth2_baseline] epoch 17/20 train_loss=0.5139 train_acc=0.7524 val_loss=0.5754 val_acc=0.7049
+[depth2_baseline] epoch 18/20 train_loss=0.5139 train_acc=0.7448 val_loss=0.5735 val_acc=0.6995
+[depth2_baseline] epoch 19/20 train_loss=0.5127 train_acc=0.7464 val_loss=0.5732 val_acc=0.7085
+[depth2_baseline] epoch 20/20 train_loss=0.5120 train_acc=0.7489 val_loss=0.5728 val_acc=0.7058
+[depth2_masked] seed=2201 fresh_initialization=true initial_patch_digest=e74cd8a9db4b39b145ac8f67469a97dd3a3bc2bd326096d83f7c357906a15adc device=cpu
+[depth2_masked] epoch 01/20 train_loss=0.6183 train_acc=0.6793 val_loss=0.6119 val_acc=0.6841
+[depth2_masked] epoch 02/20 train_loss=0.6070 train_acc=0.6787 val_loss=0.6107 val_acc=0.6760
+[depth2_masked] epoch 03/20 train_loss=0.5975 train_acc=0.6818 val_loss=0.6152 val_acc=0.6796
+[depth2_masked] epoch 04/20 train_loss=0.5880 train_acc=0.6928 val_loss=0.6111 val_acc=0.6958
+[depth2_masked] epoch 05/20 train_loss=0.5788 train_acc=0.6919 val_loss=0.6048 val_acc=0.6814
+[depth2_masked] epoch 06/20 train_loss=0.5737 train_acc=0.7013 val_loss=0.6129 val_acc=0.6751
+[depth2_masked] epoch 07/20 train_loss=0.5608 train_acc=0.7029 val_loss=0.6165 val_acc=0.6760
+[depth2_masked] epoch 08/20 train_loss=0.5528 train_acc=0.7147 val_loss=0.6094 val_acc=0.6823
+[depth2_masked] epoch 09/20 train_loss=0.5429 train_acc=0.7178 val_loss=0.6056 val_acc=0.6625
+[depth2_masked] epoch 10/20 train_loss=0.5246 train_acc=0.7373 val_loss=0.6380 val_acc=0.6209
+[depth2_masked] epoch 11/20 train_loss=0.5200 train_acc=0.7354 val_loss=0.6425 val_acc=0.5993
+[depth2_masked] epoch 12/20 train_loss=0.5146 train_acc=0.7479 val_loss=0.6435 val_acc=0.6065
+[depth2_masked] epoch 13/20 train_loss=0.5044 train_acc=0.7541 val_loss=0.6383 val_acc=0.6390
+[depth2_masked] epoch 14/20 train_loss=0.4998 train_acc=0.7526 val_loss=0.6546 val_acc=0.6029
+[depth2_masked] epoch 15/20 train_loss=0.4891 train_acc=0.7551 val_loss=0.6385 val_acc=0.6236
+[depth2_masked] epoch 16/20 train_loss=0.4881 train_acc=0.7580 val_loss=0.6541 val_acc=0.6128
+[depth2_masked] epoch 17/20 train_loss=0.4830 train_acc=0.7682 val_loss=0.6488 val_acc=0.6155
+[depth2_masked] epoch 18/20 train_loss=0.4801 train_acc=0.7707 val_loss=0.6498 val_acc=0.6101
+[depth2_masked] epoch 19/20 train_loss=0.4767 train_acc=0.7700 val_loss=0.6454 val_acc=0.6236
+[depth2_masked] epoch 20/20 train_loss=0.4775 train_acc=0.7690 val_loss=0.6459 val_acc=0.6245
+[depth3_baseline] seed=3101 fresh_initialization=true initial_patch_digest=3e7ebc154b8f1868703127f43de59a24e42a9c0d870e8d52ae5dbd7d290b0059 device=cpu
+[depth3_baseline] epoch 01/20 train_loss=0.6719 train_acc=0.5668 val_loss=0.6487 val_acc=0.6200
+[depth3_baseline] epoch 02/20 train_loss=0.6350 train_acc=0.6333 val_loss=0.6226 val_acc=0.6832
+[depth3_baseline] epoch 03/20 train_loss=0.6121 train_acc=0.6779 val_loss=0.6219 val_acc=0.6643
+[depth3_baseline] epoch 04/20 train_loss=0.5987 train_acc=0.6805 val_loss=0.6081 val_acc=0.6832
+[depth3_baseline] epoch 05/20 train_loss=0.5883 train_acc=0.6957 val_loss=0.5992 val_acc=0.6968
+[depth3_baseline] epoch 06/20 train_loss=0.5829 train_acc=0.6953 val_loss=0.5902 val_acc=0.6913
+[depth3_baseline] epoch 07/20 train_loss=0.5699 train_acc=0.7073 val_loss=0.5990 val_acc=0.6895
+[depth3_baseline] epoch 08/20 train_loss=0.5592 train_acc=0.7071 val_loss=0.6032 val_acc=0.6986
+[depth3_baseline] epoch 09/20 train_loss=0.5567 train_acc=0.7116 val_loss=0.5963 val_acc=0.6814
+[depth3_baseline] epoch 10/20 train_loss=0.5469 train_acc=0.7263 val_loss=0.5894 val_acc=0.6886
+[depth3_baseline] epoch 11/20 train_loss=0.5392 train_acc=0.7251 val_loss=0.5895 val_acc=0.6958
+[depth3_baseline] epoch 12/20 train_loss=0.5278 train_acc=0.7373 val_loss=0.5787 val_acc=0.6977
+[depth3_baseline] epoch 13/20 train_loss=0.5208 train_acc=0.7408 val_loss=0.5866 val_acc=0.6850
+[depth3_baseline] epoch 14/20 train_loss=0.5175 train_acc=0.7439 val_loss=0.5923 val_acc=0.6769
+[depth3_baseline] epoch 15/20 train_loss=0.5057 train_acc=0.7549 val_loss=0.5719 val_acc=0.7103
+[depth3_baseline] epoch 16/20 train_loss=0.5040 train_acc=0.7533 val_loss=0.5893 val_acc=0.6778
+[depth3_baseline] epoch 17/20 train_loss=0.4993 train_acc=0.7587 val_loss=0.5811 val_acc=0.6986
+[depth3_baseline] epoch 18/20 train_loss=0.4936 train_acc=0.7636 val_loss=0.5797 val_acc=0.6913
+[depth3_baseline] epoch 19/20 train_loss=0.4966 train_acc=0.7636 val_loss=0.5820 val_acc=0.6913
+[depth3_baseline] epoch 20/20 train_loss=0.4968 train_acc=0.7557 val_loss=0.5810 val_acc=0.6895
+[depth3_masked] seed=3201 fresh_initialization=true initial_patch_digest=20c17a4c8d5edc5e39f23e4582d7a11a3b1367e0f4699ec2be249d5f82e4fe56 device=cpu
+[depth3_masked] epoch 01/20 train_loss=0.7596 train_acc=0.4123 val_loss=0.7377 val_acc=0.4224
+[depth3_masked] epoch 02/20 train_loss=0.6949 train_acc=0.5268 val_loss=0.6970 val_acc=0.5153
+[depth3_masked] epoch 03/20 train_loss=0.6499 train_acc=0.6091 val_loss=0.7118 val_acc=0.5415
+[depth3_masked] epoch 04/20 train_loss=0.6199 train_acc=0.6617 val_loss=0.6423 val_acc=0.6264
+[depth3_masked] epoch 05/20 train_loss=0.5976 train_acc=0.6903 val_loss=0.6470 val_acc=0.6209
+[depth3_masked] epoch 06/20 train_loss=0.5863 train_acc=0.6880 val_loss=0.6402 val_acc=0.6336
+[depth3_masked] epoch 07/20 train_loss=0.5693 train_acc=0.6998 val_loss=0.6535 val_acc=0.6128
+[depth3_masked] epoch 08/20 train_loss=0.5549 train_acc=0.7230 val_loss=0.6163 val_acc=0.6715
+[depth3_masked] epoch 09/20 train_loss=0.5407 train_acc=0.7236 val_loss=0.6417 val_acc=0.6417
+[depth3_masked] epoch 10/20 train_loss=0.5288 train_acc=0.7350 val_loss=0.6584 val_acc=0.6020
+[depth3_masked] epoch 11/20 train_loss=0.5185 train_acc=0.7452 val_loss=0.6716 val_acc=0.5695
+[depth3_masked] epoch 12/20 train_loss=0.5052 train_acc=0.7522 val_loss=0.6749 val_acc=0.5966
+[depth3_masked] epoch 13/20 train_loss=0.4976 train_acc=0.7562 val_loss=0.6716 val_acc=0.6029
+[depth3_masked] epoch 14/20 train_loss=0.4928 train_acc=0.7611 val_loss=0.6986 val_acc=0.5623
+[depth3_masked] epoch 15/20 train_loss=0.4842 train_acc=0.7628 val_loss=0.6663 val_acc=0.6065
+[depth3_masked] epoch 16/20 train_loss=0.4809 train_acc=0.7688 val_loss=0.6873 val_acc=0.5803
+[depth3_masked] epoch 17/20 train_loss=0.4748 train_acc=0.7713 val_loss=0.6952 val_acc=0.5848
+[depth3_masked] epoch 18/20 train_loss=0.4716 train_acc=0.7754 val_loss=0.6895 val_acc=0.5875
+[depth3_masked] epoch 19/20 train_loss=0.4708 train_acc=0.7738 val_loss=0.6794 val_acc=0.5903
+[depth3_masked] epoch 20/20 train_loss=0.4726 train_acc=0.7785 val_loss=0.6864 val_acc=0.5903
+[depth4_baseline] seed=4101 fresh_initialization=true initial_patch_digest=8f17e3febe6213f74efc00c70b72484a841fc7f97aeef7a88420e3add9de0658 device=cpu
+[depth4_baseline] epoch 01/20 train_loss=0.6437 train_acc=0.6238 val_loss=0.6279 val_acc=0.6823
+[depth4_baseline] epoch 02/20 train_loss=0.6153 train_acc=0.6673 val_loss=0.6124 val_acc=0.6904
+[depth4_baseline] epoch 03/20 train_loss=0.6040 train_acc=0.6737 val_loss=0.6150 val_acc=0.6814
+[depth4_baseline] epoch 04/20 train_loss=0.5943 train_acc=0.6832 val_loss=0.6013 val_acc=0.7049
+[depth4_baseline] epoch 05/20 train_loss=0.5878 train_acc=0.6932 val_loss=0.5985 val_acc=0.6986
+[depth4_baseline] epoch 06/20 train_loss=0.5802 train_acc=0.6961 val_loss=0.5938 val_acc=0.6958
+[depth4_baseline] epoch 07/20 train_loss=0.5731 train_acc=0.7004 val_loss=0.5889 val_acc=0.7031
+[depth4_baseline] epoch 08/20 train_loss=0.5660 train_acc=0.7077 val_loss=0.5969 val_acc=0.6895
+[depth4_baseline] epoch 09/20 train_loss=0.5568 train_acc=0.7125 val_loss=0.5935 val_acc=0.6968
+[depth4_baseline] epoch 10/20 train_loss=0.5499 train_acc=0.7203 val_loss=0.5818 val_acc=0.7157
+[depth4_baseline] epoch 11/20 train_loss=0.5422 train_acc=0.7255 val_loss=0.5797 val_acc=0.7229
+[depth4_baseline] epoch 12/20 train_loss=0.5343 train_acc=0.7284 val_loss=0.5782 val_acc=0.7157
+[depth4_baseline] epoch 13/20 train_loss=0.5247 train_acc=0.7413 val_loss=0.5808 val_acc=0.7139
+[depth4_baseline] epoch 14/20 train_loss=0.5227 train_acc=0.7388 val_loss=0.5791 val_acc=0.7175
+[depth4_baseline] epoch 15/20 train_loss=0.5122 train_acc=0.7444 val_loss=0.5712 val_acc=0.7229
+[depth4_baseline] epoch 16/20 train_loss=0.5105 train_acc=0.7468 val_loss=0.5771 val_acc=0.7220
+[depth4_baseline] epoch 17/20 train_loss=0.5030 train_acc=0.7576 val_loss=0.5762 val_acc=0.7193
+[depth4_baseline] epoch 18/20 train_loss=0.4999 train_acc=0.7526 val_loss=0.5762 val_acc=0.7175
+[depth4_baseline] epoch 19/20 train_loss=0.5012 train_acc=0.7549 val_loss=0.5786 val_acc=0.7166
+[depth4_baseline] epoch 20/20 train_loss=0.5013 train_acc=0.7560 val_loss=0.5789 val_acc=0.7148
+[depth4_masked] seed=4201 fresh_initialization=true initial_patch_digest=cc18e3629ff09cbda1cdeef8179b1dc3968f10449638ec69bbf007ae9aab25ea device=cpu
+[depth4_masked] epoch 01/20 train_loss=0.6527 train_acc=0.6176 val_loss=0.6408 val_acc=0.6525
+[depth4_masked] epoch 02/20 train_loss=0.6235 train_acc=0.6660 val_loss=0.6414 val_acc=0.6390
+[depth4_masked] epoch 03/20 train_loss=0.6020 train_acc=0.6808 val_loss=0.6387 val_acc=0.6435
+[depth4_masked] epoch 04/20 train_loss=0.5851 train_acc=0.6874 val_loss=0.6126 val_acc=0.6769
+[depth4_masked] epoch 05/20 train_loss=0.5694 train_acc=0.7085 val_loss=0.6484 val_acc=0.6101
+[depth4_masked] epoch 06/20 train_loss=0.5619 train_acc=0.7083 val_loss=0.6270 val_acc=0.6480
+[depth4_masked] epoch 07/20 train_loss=0.5398 train_acc=0.7269 val_loss=0.6754 val_acc=0.5713
+[depth4_masked] epoch 08/20 train_loss=0.5283 train_acc=0.7321 val_loss=0.6313 val_acc=0.6336
+[depth4_masked] epoch 09/20 train_loss=0.5195 train_acc=0.7400 val_loss=0.6476 val_acc=0.6327
+[depth4_masked] epoch 10/20 train_loss=0.4992 train_acc=0.7586 val_loss=0.7095 val_acc=0.5731
+[depth4_masked] epoch 11/20 train_loss=0.5004 train_acc=0.7524 val_loss=0.6481 val_acc=0.6119
+[depth4_masked] epoch 12/20 train_loss=0.4840 train_acc=0.7690 val_loss=0.6418 val_acc=0.6309
+[depth4_masked] epoch 13/20 train_loss=0.4746 train_acc=0.7763 val_loss=0.6519 val_acc=0.6408
+[depth4_masked] epoch 14/20 train_loss=0.4706 train_acc=0.7746 val_loss=0.6626 val_acc=0.6164
+[depth4_masked] epoch 15/20 train_loss=0.4606 train_acc=0.7876 val_loss=0.6485 val_acc=0.6408
+[depth4_masked] epoch 16/20 train_loss=0.4576 train_acc=0.7800 val_loss=0.6637 val_acc=0.6146
+[depth4_masked] epoch 17/20 train_loss=0.4494 train_acc=0.7910 val_loss=0.6610 val_acc=0.6200
+[depth4_masked] epoch 18/20 train_loss=0.4486 train_acc=0.7935 val_loss=0.6610 val_acc=0.6191
+[depth4_masked] epoch 19/20 train_loss=0.4501 train_acc=0.7881 val_loss=0.6549 val_acc=0.6318
+[depth4_masked] epoch 20/20 train_loss=0.4449 train_acc=0.7953 val_loss=0.6541 val_acc=0.6327
+[evaluation] depth2_baseline / baseline
+[depth2_baseline/baseline] explanation samples 50/1109
+[depth2_baseline/baseline] explanation samples 100/1109
+[depth2_baseline/baseline] explanation samples 150/1109
+[depth2_baseline/baseline] explanation samples 200/1109
+[depth2_baseline/baseline] explanation samples 250/1109
+[depth2_baseline/baseline] explanation samples 300/1109
+[depth2_baseline/baseline] explanation samples 350/1109
+[depth2_baseline/baseline] explanation samples 400/1109
+[depth2_baseline/baseline] explanation samples 450/1109
+[depth2_baseline/baseline] explanation samples 500/1109
+[depth2_baseline/baseline] explanation samples 550/1109
+[depth2_baseline/baseline] explanation samples 600/1109
+[depth2_baseline/baseline] explanation samples 650/1109
+[depth2_baseline/baseline] explanation samples 700/1109
+[depth2_baseline/baseline] explanation samples 750/1109
+[depth2_baseline/baseline] explanation samples 800/1109
+[depth2_baseline/baseline] explanation samples 850/1109
+[depth2_baseline/baseline] explanation samples 900/1109
+[depth2_baseline/baseline] explanation samples 950/1109
+[depth2_baseline/baseline] explanation samples 1000/1109
+[depth2_baseline/baseline] explanation samples 1050/1109
+[depth2_baseline/baseline] explanation samples 1100/1109
+[evaluation] depth2_masked / masked_uniform
+[depth2_masked/masked_uniform] explanation samples 50/1109
+[depth2_masked/masked_uniform] explanation samples 100/1109
+[depth2_masked/masked_uniform] explanation samples 150/1109
+[depth2_masked/masked_uniform] explanation samples 200/1109
+[depth2_masked/masked_uniform] explanation samples 250/1109
+[depth2_masked/masked_uniform] explanation samples 300/1109
+[depth2_masked/masked_uniform] explanation samples 350/1109
+[depth2_masked/masked_uniform] explanation samples 400/1109
+[depth2_masked/masked_uniform] explanation samples 450/1109
+[depth2_masked/masked_uniform] explanation samples 500/1109
+[depth2_masked/masked_uniform] explanation samples 550/1109
+[depth2_masked/masked_uniform] explanation samples 600/1109
+[depth2_masked/masked_uniform] explanation samples 650/1109
+[depth2_masked/masked_uniform] explanation samples 700/1109
+[depth2_masked/masked_uniform] explanation samples 750/1109
+[depth2_masked/masked_uniform] explanation samples 800/1109
+[depth2_masked/masked_uniform] explanation samples 850/1109
+[depth2_masked/masked_uniform] explanation samples 900/1109
+[depth2_masked/masked_uniform] explanation samples 950/1109
+[depth2_masked/masked_uniform] explanation samples 1000/1109
+[depth2_masked/masked_uniform] explanation samples 1050/1109
+[depth2_masked/masked_uniform] explanation samples 1100/1109
+[evaluation] depth2_masked / masked_trimap
+[depth2_masked/masked_trimap] explanation samples 50/1109
+[depth2_masked/masked_trimap] explanation samples 100/1109
+[depth2_masked/masked_trimap] explanation samples 150/1109
+[depth2_masked/masked_trimap] explanation samples 200/1109
+[depth2_masked/masked_trimap] explanation samples 250/1109
+[depth2_masked/masked_trimap] explanation samples 300/1109
+[depth2_masked/masked_trimap] explanation samples 350/1109
+[depth2_masked/masked_trimap] explanation samples 400/1109
+[depth2_masked/masked_trimap] explanation samples 450/1109
+[depth2_masked/masked_trimap] explanation samples 500/1109
+[depth2_masked/masked_trimap] explanation samples 550/1109
+[depth2_masked/masked_trimap] explanation samples 600/1109
+[depth2_masked/masked_trimap] explanation samples 650/1109
+[depth2_masked/masked_trimap] explanation samples 700/1109
+[depth2_masked/masked_trimap] explanation samples 750/1109
+[depth2_masked/masked_trimap] explanation samples 800/1109
+[depth2_masked/masked_trimap] explanation samples 850/1109
+[depth2_masked/masked_trimap] explanation samples 900/1109
+[depth2_masked/masked_trimap] explanation samples 950/1109
+[depth2_masked/masked_trimap] explanation samples 1000/1109
+[depth2_masked/masked_trimap] explanation samples 1050/1109
+[depth2_masked/masked_trimap] explanation samples 1100/1109
+[propagation] depth2_masked full test set
+[evaluation] depth3_baseline / baseline
+[depth3_baseline/baseline] explanation samples 50/1109
+[depth3_baseline/baseline] explanation samples 100/1109
+[depth3_baseline/baseline] explanation samples 150/1109
+[depth3_baseline/baseline] explanation samples 200/1109
+[depth3_baseline/baseline] explanation samples 250/1109
+[depth3_baseline/baseline] explanation samples 300/1109
+[depth3_baseline/baseline] explanation samples 350/1109
+[depth3_baseline/baseline] explanation samples 400/1109
+[depth3_baseline/baseline] explanation samples 450/1109
+[depth3_baseline/baseline] explanation samples 500/1109
+[depth3_baseline/baseline] explanation samples 550/1109
+[depth3_baseline/baseline] explanation samples 600/1109
+[depth3_baseline/baseline] explanation samples 650/1109
+[depth3_baseline/baseline] explanation samples 700/1109
+[depth3_baseline/baseline] explanation samples 750/1109
+[depth3_baseline/baseline] explanation samples 800/1109
+[depth3_baseline/baseline] explanation samples 850/1109
+[depth3_baseline/baseline] explanation samples 900/1109
+[depth3_baseline/baseline] explanation samples 950/1109
+[depth3_baseline/baseline] explanation samples 1000/1109
+[depth3_baseline/baseline] explanation samples 1050/1109
+[depth3_baseline/baseline] explanation samples 1100/1109
+[evaluation] depth3_masked / masked_uniform
+[depth3_masked/masked_uniform] explanation samples 50/1109
+[depth3_masked/masked_uniform] explanation samples 100/1109
+[depth3_masked/masked_uniform] explanation samples 150/1109
+[depth3_masked/masked_uniform] explanation samples 200/1109
+[depth3_masked/masked_uniform] explanation samples 250/1109
+[depth3_masked/masked_uniform] explanation samples 300/1109
+[depth3_masked/masked_uniform] explanation samples 350/1109
+[depth3_masked/masked_uniform] explanation samples 400/1109
+[depth3_masked/masked_uniform] explanation samples 450/1109
+[depth3_masked/masked_uniform] explanation samples 500/1109
+[depth3_masked/masked_uniform] explanation samples 550/1109
+[depth3_masked/masked_uniform] explanation samples 600/1109
+[depth3_masked/masked_uniform] explanation samples 650/1109
+[depth3_masked/masked_uniform] explanation samples 700/1109
+[depth3_masked/masked_uniform] explanation samples 750/1109
+[depth3_masked/masked_uniform] explanation samples 800/1109
+[depth3_masked/masked_uniform] explanation samples 850/1109
+[depth3_masked/masked_uniform] explanation samples 900/1109
+[depth3_masked/masked_uniform] explanation samples 950/1109
+[depth3_masked/masked_uniform] explanation samples 1000/1109
+[depth3_masked/masked_uniform] explanation samples 1050/1109
+[depth3_masked/masked_uniform] explanation samples 1100/1109
+[evaluation] depth3_masked / masked_trimap
+[depth3_masked/masked_trimap] explanation samples 50/1109
+[depth3_masked/masked_trimap] explanation samples 100/1109
+[depth3_masked/masked_trimap] explanation samples 150/1109
+[depth3_masked/masked_trimap] explanation samples 200/1109
+[depth3_masked/masked_trimap] explanation samples 250/1109
+[depth3_masked/masked_trimap] explanation samples 300/1109
+[depth3_masked/masked_trimap] explanation samples 350/1109
+[depth3_masked/masked_trimap] explanation samples 400/1109
+[depth3_masked/masked_trimap] explanation samples 450/1109
+[depth3_masked/masked_trimap] explanation samples 500/1109
+[depth3_masked/masked_trimap] explanation samples 550/1109
+[depth3_masked/masked_trimap] explanation samples 600/1109
+[depth3_masked/masked_trimap] explanation samples 650/1109
+[depth3_masked/masked_trimap] explanation samples 700/1109
+[depth3_masked/masked_trimap] explanation samples 750/1109
+[depth3_masked/masked_trimap] explanation samples 800/1109
+[depth3_masked/masked_trimap] explanation samples 850/1109
+[depth3_masked/masked_trimap] explanation samples 900/1109
+[depth3_masked/masked_trimap] explanation samples 950/1109
+[depth3_masked/masked_trimap] explanation samples 1000/1109
+[depth3_masked/masked_trimap] explanation samples 1050/1109
+[depth3_masked/masked_trimap] explanation samples 1100/1109
+[propagation] depth3_masked full test set
+[evaluation] depth4_baseline / baseline
+[depth4_baseline/baseline] explanation samples 50/1109
+[depth4_baseline/baseline] explanation samples 100/1109
+[depth4_baseline/baseline] explanation samples 150/1109
+[depth4_baseline/baseline] explanation samples 200/1109
+[depth4_baseline/baseline] explanation samples 250/1109
+[depth4_baseline/baseline] explanation samples 300/1109
+[depth4_baseline/baseline] explanation samples 350/1109
+[depth4_baseline/baseline] explanation samples 400/1109
+[depth4_baseline/baseline] explanation samples 450/1109
+[depth4_baseline/baseline] explanation samples 500/1109
+[depth4_baseline/baseline] explanation samples 550/1109
+[depth4_baseline/baseline] explanation samples 600/1109
+[depth4_baseline/baseline] explanation samples 650/1109
+[depth4_baseline/baseline] explanation samples 700/1109
+[depth4_baseline/baseline] explanation samples 750/1109
+[depth4_baseline/baseline] explanation samples 800/1109
+[depth4_baseline/baseline] explanation samples 850/1109
+[depth4_baseline/baseline] explanation samples 900/1109
+[depth4_baseline/baseline] explanation samples 950/1109
+[depth4_baseline/baseline] explanation samples 1000/1109
+[depth4_baseline/baseline] explanation samples 1050/1109
+[depth4_baseline/baseline] explanation samples 1100/1109
+[evaluation] depth4_masked / masked_uniform
+[depth4_masked/masked_uniform] explanation samples 50/1109
+[depth4_masked/masked_uniform] explanation samples 100/1109
+[depth4_masked/masked_uniform] explanation samples 150/1109
+[depth4_masked/masked_uniform] explanation samples 200/1109
+[depth4_masked/masked_uniform] explanation samples 250/1109
+[depth4_masked/masked_uniform] explanation samples 300/1109
+[depth4_masked/masked_uniform] explanation samples 350/1109
+[depth4_masked/masked_uniform] explanation samples 400/1109
+[depth4_masked/masked_uniform] explanation samples 450/1109
+[depth4_masked/masked_uniform] explanation samples 500/1109
+[depth4_masked/masked_uniform] explanation samples 550/1109
+[depth4_masked/masked_uniform] explanation samples 600/1109
+[depth4_masked/masked_uniform] explanation samples 650/1109
+[depth4_masked/masked_uniform] explanation samples 700/1109
+[depth4_masked/masked_uniform] explanation samples 750/1109
+[depth4_masked/masked_uniform] explanation samples 800/1109
+[depth4_masked/masked_uniform] explanation samples 850/1109
+[depth4_masked/masked_uniform] explanation samples 900/1109
+[depth4_masked/masked_uniform] explanation samples 950/1109
+[depth4_masked/masked_uniform] explanation samples 1000/1109
+[depth4_masked/masked_uniform] explanation samples 1050/1109
+[depth4_masked/masked_uniform] explanation samples 1100/1109
+[evaluation] depth4_masked / masked_trimap
+[depth4_masked/masked_trimap] explanation samples 50/1109
+[depth4_masked/masked_trimap] explanation samples 100/1109
+[depth4_masked/masked_trimap] explanation samples 150/1109
+[depth4_masked/masked_trimap] explanation samples 200/1109
+[depth4_masked/masked_trimap] explanation samples 250/1109
+[depth4_masked/masked_trimap] explanation samples 300/1109
+[depth4_masked/masked_trimap] explanation samples 350/1109
+[depth4_masked/masked_trimap] explanation samples 400/1109
+[depth4_masked/masked_trimap] explanation samples 450/1109
+[depth4_masked/masked_trimap] explanation samples 500/1109
+[depth4_masked/masked_trimap] explanation samples 550/1109
+[depth4_masked/masked_trimap] explanation samples 600/1109
+[depth4_masked/masked_trimap] explanation samples 650/1109
+[depth4_masked/masked_trimap] explanation samples 700/1109
+[depth4_masked/masked_trimap] explanation samples 750/1109
+[depth4_masked/masked_trimap] explanation samples 800/1109
+[depth4_masked/masked_trimap] explanation samples 850/1109
+[depth4_masked/masked_trimap] explanation samples 900/1109
+[depth4_masked/masked_trimap] explanation samples 950/1109
+[depth4_masked/masked_trimap] explanation samples 1000/1109
+[depth4_masked/masked_trimap] explanation samples 1050/1109
+[depth4_masked/masked_trimap] explanation samples 1100/1109
+[propagation] depth4_masked full test set
+[IG convergence] completed german_shorthaired_167 / depth2_baseline
+[IG convergence] completed german_shorthaired_167 / depth2_masked
+[IG convergence] completed german_shorthaired_167 / depth3_baseline
+[IG convergence] completed german_shorthaired_167 / depth3_masked
+[IG convergence] completed german_shorthaired_167 / depth4_baseline
+[IG convergence] completed german_shorthaired_167 / depth4_masked
+[IG convergence] completed keeshond_101 / depth2_baseline
+[IG convergence] completed keeshond_101 / depth2_masked
+[IG convergence] completed keeshond_101 / depth3_baseline
+[IG convergence] completed keeshond_101 / depth3_masked
+[IG convergence] completed keeshond_101 / depth4_baseline
+[IG convergence] completed keeshond_101 / depth4_masked
+[IG convergence] completed Birman_136 / depth2_baseline
+[IG convergence] completed Birman_136 / depth2_masked
+[IG convergence] completed Birman_136 / depth3_baseline
+[IG convergence] completed Birman_136 / depth3_masked
+[IG convergence] completed Birman_136 / depth4_baseline
+[IG convergence] completed Birman_136 / depth4_masked
+[IG convergence] completed shiba_inu_91 / depth2_baseline
+[IG convergence] completed shiba_inu_91 / depth2_masked
+[IG convergence] completed shiba_inu_91 / depth3_baseline
+[IG convergence] completed shiba_inu_91 / depth3_masked
+[IG convergence] completed shiba_inu_91 / depth4_baseline
+[IG convergence] completed shiba_inu_91 / depth4_masked
+[IG convergence] completed Ragdoll_5 / depth2_baseline
+[IG convergence] completed Ragdoll_5 / depth2_masked
+[IG convergence] completed Ragdoll_5 / depth3_baseline
+[IG convergence] completed Ragdoll_5 / depth3_masked
+[IG convergence] completed Ragdoll_5 / depth4_baseline
+[IG convergence] completed Ragdoll_5 / depth4_masked
+COMPLETE run=depth_experiment_20261018_123005_0db09034 report=C:\Users\thota\Desktop\BTP A\results\phase1\runs\depth_experiment_20261018_123005_0db09034\DEPTH_EXPERIMENT_REPORT.md figures=30

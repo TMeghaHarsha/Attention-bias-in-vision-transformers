@@ -1,0 +1,46 @@
+{
+  "status": "complete; training, full-test evaluation, and visual analysis finished",
+  "requested_conditions": [
+    "Baseline",
+    "Masked + Uniform + lambda 0.40",
+    "Masked + Trimap + lambda 0.40"
+  ],
+  "verified_reference": {
+    "architecture": "two_head_masked",
+    "loss": "cross entropy + lambda * mean KL(T_mask || A_learned)",
+    "lambda": 0.4,
+    "train_mask_target": "trimap-derived foreground occupancy",
+    "primary_inference_mask": "uniform distribution over 36 patches",
+    "trimap_inference": "oracle/diagnostic condition",
+    "epochs": 20,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "CosineAnnealingLR, T_max=20",
+    "image_size": 96,
+    "patch_size": 16,
+    "split_seed": 42,
+    "split_sha256": "97bca0e839aaa5cfc2e20ba7e09718d16eced2722019111bb521df437059dec2"
+  },
+  "owner_selected_mapping": {
+    "baseline": "ordinary two-learned-head ViT; no fixed head and no KL term",
+    "masked_uniform_lambda_0.40": "fixed head and detached KL target are uniform during training; uniform inference",
+    "masked_trimap_lambda_0.40": "fixed head and detached KL target are trimap occupancy during training; trimap inference",
+    "seed": 42,
+    "matched_initialization": "shared baseline tensors copied into masked models; extra fixed-head input columns zero initialized"
+  },
+  "verification_performed": {
+    "local_runtime": "project-local Python environment; PyTorch 2.10.0+cpu",
+    "kl_forward_backward_smoke": "passed; finite objective, trainable gradients and updates, fixed buffers have no gradients and remain unchanged",
+    "checkpoint_load": "strict load passed for existing baseline and lambda 0.40 epoch 5, 10, 15, 20 checkpoints"
+  },
+  "not_performed": [
+    "new training",
+    "new held-out test evaluation",
+    "new localization metrics",
+    "new SS-Grad-CAM or attention-head figures"
+  ],
+  "historical_outputs_preserved": true,
+  "random_inversion_used": false
+}

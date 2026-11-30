@@ -1,0 +1,29 @@
+{
+  "classification": {
+    "accuracy": 0.25,
+    "precision_macro": 0.125,
+    "recall_macro": 0.5,
+    "f1_macro": 0.2,
+    "n_samples": 4
+  },
+  "explanations": {
+    "n_explained": 4,
+    "attention": {
+      "foreground_ratio_mean": 0.18277837148757992,
+      "iou_mean": 0.22053498785101372,
+      "cosine_similarity_mean": 0.5228215008974075
+    },
+    "post_attention_gradcam": {
+      "foreground_ratio_mean": 0.10981500147584645,
+      "iou_mean": 0.035328352920069514
+    },
+    "pre_attention_gradcam": {
+      "foreground_ratio_mean": 0.13416844223364355,
+      "iou_mean": 0.09363837854190649
+    },
+    "integrated_gradients": {
+      "foreground_ratio_mean": 0.16480378992010086,
+      "iou_mean": 0.10943377045125396
+    }
+  }
+}

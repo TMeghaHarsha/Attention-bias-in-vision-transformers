@@ -1,0 +1,7 @@
+"Method","Mean_runtime_seconds","Median_runtime_seconds","StdDev_runtime_seconds","Forward_evaluations","Backward_evaluations","Memory","N","Sample"
+"Existing Grad-CAM","0.008646119991317392","0.00777899997774512","0.002131755681656939","1","1","N/A; not measured","5","Abyssinian_1, target cat"
+"Grad-CAM++","0.0029460399877279998","0.00275470002088696","0.0006034413499522602","1","1","N/A; not measured","5","Abyssinian_1, target cat"
+"Integrated Gradients (16 steps)","0.023147500003688037","0.0231181000126526","0.0038271592795586207","18","16","N/A; not measured","5","Abyssinian_1, target cat"
+"SS-Grad-CAM (classifier adaptation)","0.0027226599864661693","0.00258800003211945","0.0002894901078658302","1","1","N/A; not measured","5","Abyssinian_1, target cat"
+"SS-Grad-CAM++ (classifier adaptation)","0.0029225799953565","0.00297809997573495","0.00011958494470547262","1","1","N/A; not measured","5","Abyssinian_1, target cat"
+"VX-CODE (classifier adaptation)","0.03706557997502387","0.0345977999968454","0.008823816727098938","52","0","N/A; not measured","5","Abyssinian_1, target cat"

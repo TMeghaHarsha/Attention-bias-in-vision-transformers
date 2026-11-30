@@ -1,0 +1,68 @@
+{
+  "device": "CPU only; CUDA unavailable",
+  "u2net_forward_320_ms_mean": 561.4183100013179,
+  "u2net_forward_320_ms_sample_sd": 23.776896118421792,
+  "u2net_repeats": 10,
+  "explanation_ms_by_model_method": {
+    "ordinary": {
+      "ss_gradcam": {
+        "mean": 6.967789995542262,
+        "sample_sd": 10.425221294674555,
+        "n": 10
+      },
+      "hirescam": {
+        "mean": 3.515919997880701,
+        "sample_sd": 0.6660575860182998,
+        "n": 10
+      }
+    },
+    "kl040": {
+      "ss_gradcam": {
+        "mean": 4.18636999966111,
+        "sample_sd": 0.7136026677080475,
+        "n": 10
+      },
+      "hirescam": {
+        "mean": 4.023510000843089,
+        "sample_sd": 0.7276193739703136,
+        "n": 10
+      }
+    },
+    "multitask_lambda1": {
+      "ss_gradcam": {
+        "mean": 4.45960999786621,
+        "sample_sd": 0.7435864291355864,
+        "n": 10
+      },
+      "hirescam": {
+        "mean": 4.136650000873487,
+        "sample_sd": 0.8712682896458204,
+        "n": 10
+      }
+    },
+    "sm_guided_adaptation": {
+      "ss_gradcam": {
+        "mean": 4.8003899995819665,
+        "sample_sd": 0.7135526689008872,
+        "n": 10
+      },
+      "hirescam": {
+        "mean": 4.815309999685269,
+        "sample_sd": 0.9353862825632887,
+        "n": 10
+      }
+    },
+    "attention_bias_beta0p5": {
+      "ss_gradcam": {
+        "mean": 4.059619999316055,
+        "sample_sd": 0.2733841554555647,
+        "n": 10
+      },
+      "hirescam": {
+        "mean": 4.016510001383722,
+        "sample_sd": 0.43802954906397346,
+        "n": 10
+      }
+    }
+  }
+}

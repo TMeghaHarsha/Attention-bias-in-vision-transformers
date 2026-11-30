@@ -1,0 +1,208 @@
+{
+  "sample": {
+    "image_id": "boxer_47",
+    "image_filename": "images\\boxer_47.jpg",
+    "trimap_filename": "trimaps\\boxer_47.png",
+    "ground_truth_class": "Dog",
+    "frozen_test_split_member": true,
+    "selection_reason": "Chosen from a deterministic random subset of 200 frozen-test dogs (candidate seed 20261112): baseline attention \u00d7 Grad-CAM placed less product mass on foreground than its area share, while all four other models placed more. Selected for visualization only, not model evaluation.",
+    "attention_cam_product_foreground_mass_by_model": {
+      "ordinary": 0.2782760113477707,
+      "mask_guided_ce_only": 0.733452171087265,
+      "kl040": 0.6160216927528381,
+      "sm_vit": 0.542574554681778,
+      "multitask": 0.3760605901479721
+    },
+    "attention_cam_product_foreground_area_ratio_by_model": {
+      "ordinary": 0.7435754349657326,
+      "mask_guided_ce_only": 1.9598420090231867,
+      "kl040": 1.6460585154951342,
+      "sm_vit": 1.4498019737484418,
+      "multitask": 1.0048635365241252
+    },
+    "trimap_role": "The trimap is displayed and used only for localization reference; it is not passed to inference. The trained mask-guided models receive their recorded uniform patch mask."
+  },
+  "model_checkpoints": {
+    "ordinary": {
+      "display_name": "Ordinary D2 Baseline",
+      "checkpoint_path": "experiment_A_lambda_alignment/checkpoints/reference_baseline_seed42/best_validation.pt",
+      "sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+      "checkpoint_epoch": 17,
+      "checkpoint_seed": 42,
+      "prediction": {
+        "class": "Dog",
+        "confidence": 0.5141704678535461,
+        "cat_probability": 0.48582953214645386,
+        "dog_probability": 0.5141704678535461,
+        "correct": true
+      },
+      "attention_heads_per_layer_included": [
+        2,
+        2
+      ],
+      "inference_condition": "RGB image only; no mask or saliency input",
+      "segmentation_head_present": false,
+      "ss_gradcam": {
+        "method": "existing classifier-adapted SS-Grad-CAM",
+        "target_class": "Dog",
+        "target_class_index": 1,
+        "positive_map_empty": false,
+        "normalization": "existing per-image positive-map normalization to [0,1]"
+      }
+    },
+    "mask_guided_ce_only": {
+      "display_name": "Fixed Mask-Guided D2",
+      "checkpoint_path": "experiment_A_lambda_alignment/checkpoints/lambda_0p00_seed42/best_validation.pt",
+      "sha256": "95e79ccbfd101f6ad895d06863743a20c96beb99c34e31b75737ac2603e2cc10",
+      "checkpoint_epoch": 10,
+      "checkpoint_seed": 42,
+      "prediction": {
+        "class": "Dog",
+        "confidence": 0.7024906277656555,
+        "cat_probability": 0.2975093126296997,
+        "dog_probability": 0.7024906277656555,
+        "correct": true
+      },
+      "attention_heads_per_layer_included": [
+        3,
+        3
+      ],
+      "inference_condition": "uniform 36-patch mask, matching the recorded primary inference condition",
+      "segmentation_head_present": false,
+      "ss_gradcam": {
+        "method": "existing classifier-adapted SS-Grad-CAM",
+        "target_class": "Dog",
+        "target_class_index": 1,
+        "positive_map_empty": false,
+        "normalization": "existing per-image positive-map normalization to [0,1]"
+      }
+    },
+    "kl040": {
+      "display_name": "KL-Alignment D2 (\u03bb = 0.40)",
+      "checkpoint_path": "results/experiment_G_lambda_final_confirmation_20261029_01/checkpoints/lambda_0p40_seed45/best_validation.pt",
+      "sha256": "6f21e00f33423a2552ec0e0024b0a25134c6ba739fafea4ef577291a980de37c",
+      "checkpoint_epoch": 5,
+      "checkpoint_seed": 45,
+      "prediction": {
+        "class": "Dog",
+        "confidence": 0.6485527157783508,
+        "cat_probability": 0.3514472246170044,
+        "dog_probability": 0.6485527157783508,
+        "correct": true
+      },
+      "attention_heads_per_layer_included": [
+        3,
+        3
+      ],
+      "inference_condition": "uniform 36-patch mask, matching the recorded primary inference condition",
+      "segmentation_head_present": false,
+      "ss_gradcam": {
+        "method": "existing classifier-adapted SS-Grad-CAM",
+        "target_class": "Dog",
+        "target_class_index": 1,
+        "positive_map_empty": false,
+        "normalization": "existing per-image positive-map normalization to [0,1]"
+      }
+    },
+    "sm_vit": {
+      "display_name": "SM-ViT-Inspired D2",
+      "checkpoint_path": "results/next_research_phase/checkpoints/sm_vit/sm_guided_adaptation_seed42/best_validation.pt",
+      "sha256": "f9f0946c62bbd454a868b67de745635898d97d9e7451a79ae46f38f05cca1799",
+      "checkpoint_epoch": 13,
+      "checkpoint_seed": 42,
+      "prediction": {
+        "class": "Dog",
+        "confidence": 0.6199904084205627,
+        "cat_probability": 0.3800095319747925,
+        "dog_probability": 0.6199904084205627,
+        "correct": true
+      },
+      "attention_heads_per_layer_included": [
+        2,
+        2
+      ],
+      "inference_condition": "RGB image plus cached image-derived U2-Net saliency; no ground-truth trimap input",
+      "segmentation_head_present": false,
+      "ss_gradcam": {
+        "method": "existing classifier-adapted SS-Grad-CAM",
+        "target_class": "Dog",
+        "target_class_index": 1,
+        "positive_map_empty": false,
+        "normalization": "existing per-image positive-map normalization to [0,1]"
+      }
+    },
+    "multitask": {
+      "display_name": "Multi-Task Segmentation + Classification D2",
+      "checkpoint_path": "results/next_research_phase/checkpoints/multitask_vit/multitask_lam1_seed42/best_validation.pt",
+      "sha256": "24a6ff4d3c918c079ef79be7ab89e0f75213e47c0657d14317ef3ecd1c9b9ac3",
+      "checkpoint_epoch": 18,
+      "checkpoint_seed": 42,
+      "prediction": {
+        "class": "Dog",
+        "confidence": 0.5946040749549866,
+        "cat_probability": 0.40539589524269104,
+        "dog_probability": 0.5946040749549866,
+        "correct": true
+      },
+      "attention_heads_per_layer_included": [
+        2,
+        2
+      ],
+      "inference_condition": "RGB image only; segmentation is predicted by its own output head",
+      "segmentation_head_present": true,
+      "ss_gradcam": {
+        "method": "existing classifier-adapted SS-Grad-CAM",
+        "target_class": "Dog",
+        "target_class_index": 1,
+        "positive_map_empty": false,
+        "normalization": "existing per-image positive-map normalization to [0,1]"
+      }
+    }
+  },
+  "target_class_convention": "SS-Grad-CAM targets the ground-truth class for every model, matching the fixed-five localization metric rows.",
+  "attention_aggregation": {
+    "method": "For each layer, average the 36x36 attention matrix over query positions, then average heads; average the resulting key-importance maps across both Transformer layers; reshape row-major to 6x6.",
+    "fixed_mask_head": "Included for the Fixed Mask-Guided and KL models because the existing model.layer_attention_maps and IoU evaluation include all returned heads.",
+    "visualization_scale": "Pre/post SS-Grad-CAM maps use positive-map per-image normalization; final attention maps use one shared scale.",
+    "pre_post_maps": "SS-Grad-CAM is computed from tokens entering the final attention block (pre) and tokens after the attention stack and final LayerNorm (post). Maps use the same target class and localization method."
+  },
+  "preprocessing": {
+    "model_input": "RGB, resize to 96x96 with bilinear interpolation, ToTensor, ImageNet mean/std normalization [0.485,0.456,0.406]/[0.229,0.224,0.225]. No crop or flip.",
+    "display": "Original RGB image and trimap shown at native source resolution; explanation maps are resized to the original image size for aligned overlays.",
+    "trimap_display": "Native-size trimap. Dataset labels: 1 foreground, 2 background, 3 boundary/uncertain.",
+    "trimap_inference_role": "Not passed as inference data. Fixed Mask-Guided and KL models receive uniform 1/36 patch distributions, matching their primary comparison inference condition.",
+    "sm_vit_saliency": "Image-derived saliency from results/next_research_phase/saliency_maps/cache/boxer_47.npz; no trimap input."
+  },
+  "visualization_settings": {
+    "individual_canvas": {
+      "pixels": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "dpi": 120
+    },
+    "comparison_canvas": {
+      "pixels": [
+        1920,
+        1080
+      ],
+      "format": "PNG",
+      "dpi": 120
+    },
+    "attention_colormap": "magma",
+    "attention_normalization": "multiplicative attention \u00d7 SS-Grad-CAM maps max-normalized per panel",
+    "ss_gradcam_colormap": "jet",
+    "ss_gradcam_normalization": "existing per-image normalized map, displayed with common fixed limits [0,1]; values express relative activation within each explanation, not absolute magnitude across models",
+    "overlay_opacity": 0.43,
+    "multitask_segmentation_threshold": 0.5,
+    "outputs": [
+      "01_baseline_visualization.png",
+      "02_fixed_mask_guided_visualization.png",
+      "03_kl_alignment_visualization.png",
+      "04_sm_vit_visualization.png",
+      "05_multitask_visualization.png",
+      "06_five_model_comparison.png"
+    ]
+  }
+}

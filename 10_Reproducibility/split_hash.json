@@ -1,0 +1,11 @@
+{
+  "authoritative_ids": "experiment_A_lambda_alignment/configs/frozen_experiment_b_split_ids.json",
+  "counts": {
+    "train": 5164,
+    "validation": 1112,
+    "test": 1114
+  },
+  "supplied_project_sha256": "97bca0e839aaa5cfc2e20ba7e09718d16eced2722019111bb521df437059dec2",
+  "recomputed_canonical_json_sha256": "8fac55c3ca346dc75859bf2532ee4a10438c8d43cd5df165f91dfbd3c3ec4f09",
+  "note": "Project-declared fingerprint differs from canonical JSON serialization hash; exact legacy fingerprint algorithm is not located. Root split_verification.json is stale."
+}

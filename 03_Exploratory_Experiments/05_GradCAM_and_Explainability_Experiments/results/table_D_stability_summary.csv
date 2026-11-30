@@ -1,0 +1,11 @@
+method,configuration,stability_metric,mean,sd,median,n_finite,n_total
+IG32 vs IG64,32-step versus 64-step IG,positive normalized-map Pearson correlation,0.9999210468159341,3.144210910683829e-05,0.9999254366114978,2224,4448
+Existing Grad-CAM,cat-target versus dog-target map,target-map Pearson correlation,-0.47671515248561663,0.12083565621760219,-0.4756940901218631,1041,1112
+Grad-CAM++,cat-target versus dog-target map,target-map Pearson correlation,-0.2619693315708835,0.22522581700022276,-0.29255542661582534,1023,1112
+SS-Grad-CAM adaptation,cat-target versus dog-target map,target-map Pearson correlation,-0.3948830431156011,0.12252361125968574,-0.3999830675464949,1071,1112
+SS-Grad-CAM++ adaptation,cat-target versus dog-target map,target-map Pearson correlation,-0.06057623031177431,0.23357921357517383,-0.10049407770178934,1062,1112
+IG32,cat-target versus dog-target map,target-map Pearson correlation,-0.29583948056920034,0.04364232260638587,-0.29846736314214906,1112,1112
+IG64,cat-target versus dog-target map,target-map Pearson correlation,-0.29586539044183846,0.043640485501594196,-0.29863271905727246,1112,1112
+IG32,32-step IG,absolute completeness error (target-logit units),0.005394770664987053,0.004317736365477359,0.004371285438537598,2224,2224
+IG64,64-step IG,absolute completeness error (target-logit units),0.002289544569877841,0.0018763110278357817,0.0018540620803833008,2224,2224
+VX r2 m4,same image/target repeated,selected order exact-match rate,1.0,0.0,1.0,80,80

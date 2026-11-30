@@ -1,0 +1,152 @@
+[
+  {
+    "sample_id": "german_shorthaired_167",
+    "image_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\raw\\images\\german_shorthaired_167.jpg",
+    "trimap_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\annotations\\trimaps\\german_shorthaired_167.png",
+    "true_label": 1,
+    "reason": "highest_attention_iou_among_baseline_errors",
+    "predictions": {
+      "depth2_baseline": {
+        "baseline": 1
+      },
+      "depth2_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth3_baseline": {
+        "baseline": 0
+      },
+      "depth3_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 0
+      },
+      "depth4_baseline": {
+        "baseline": 0
+      },
+      "depth4_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 0
+      }
+    }
+  },
+  {
+    "sample_id": "keeshond_101",
+    "image_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\raw\\images\\keeshond_101.jpg",
+    "trimap_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\annotations\\trimaps\\keeshond_101.png",
+    "true_label": 1,
+    "reason": "baseline_correct",
+    "predictions": {
+      "depth2_baseline": {
+        "baseline": 1
+      },
+      "depth2_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth3_baseline": {
+        "baseline": 1
+      },
+      "depth3_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth4_baseline": {
+        "baseline": 1
+      },
+      "depth4_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      }
+    }
+  },
+  {
+    "sample_id": "Birman_136",
+    "image_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\raw\\images\\Birman_136.jpg",
+    "trimap_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\annotations\\trimaps\\Birman_136.png",
+    "true_label": 0,
+    "reason": "masking_harms_prediction",
+    "predictions": {
+      "depth2_baseline": {
+        "baseline": 0
+      },
+      "depth2_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth3_baseline": {
+        "baseline": 0
+      },
+      "depth3_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 0
+      },
+      "depth4_baseline": {
+        "baseline": 0
+      },
+      "depth4_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      }
+    }
+  },
+  {
+    "sample_id": "shiba_inu_91",
+    "image_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\raw\\images\\shiba_inu_91.jpg",
+    "trimap_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\annotations\\trimaps\\shiba_inu_91.png",
+    "true_label": 1,
+    "reason": "masking_improves_prediction",
+    "predictions": {
+      "depth2_baseline": {
+        "baseline": 0
+      },
+      "depth2_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth3_baseline": {
+        "baseline": 0
+      },
+      "depth3_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth4_baseline": {
+        "baseline": 0
+      },
+      "depth4_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      }
+    }
+  },
+  {
+    "sample_id": "Ragdoll_5",
+    "image_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\raw\\images\\Ragdoll_5.jpg",
+    "trimap_path": "C:\\Users\\thota\\Desktop\\BTP A\\data\\annotations\\trimaps\\Ragdoll_5.png",
+    "true_label": 0,
+    "reason": "attention_gradient_disagreement_depth3_baseline",
+    "predictions": {
+      "depth2_baseline": {
+        "baseline": 1
+      },
+      "depth2_masked": {
+        "masked_uniform": 0,
+        "masked_trimap": 0
+      },
+      "depth3_baseline": {
+        "baseline": 1
+      },
+      "depth3_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 1
+      },
+      "depth4_baseline": {
+        "baseline": 1
+      },
+      "depth4_masked": {
+        "masked_uniform": 1,
+        "masked_trimap": 0
+      }
+    }
+  }
+]

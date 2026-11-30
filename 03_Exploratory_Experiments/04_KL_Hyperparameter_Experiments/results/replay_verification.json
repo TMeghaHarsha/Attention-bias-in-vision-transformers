@@ -1,0 +1,22 @@
+{
+  "model_weights_identical_to_prior_run": {
+    "lambda_0p00": {
+      "best_validation.pt": true,
+      "final_epoch.pt": true
+    },
+    "lambda_0p05": {
+      "best_validation.pt": true,
+      "final_epoch.pt": true
+    },
+    "lambda_0p10": {
+      "best_validation.pt": true,
+      "final_epoch.pt": true
+    },
+    "lambda_0p20": {
+      "best_validation.pt": true,
+      "final_epoch.pt": true
+    }
+  },
+  "all_exact": true,
+  "implication": "New epoch 5/10/15/20 snapshots extend the same seed-42 training trajectory; best and final weights are exactly reused/reproduced."
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.6460351182175273,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6303253292021689,
+    "validation_loss": 0.6387291001758987,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6321942446043165,
+    "learning_rate": 9.938441702975689e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.6208788535559852,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6597598760650658,
+    "validation_loss": 0.6101515614729134,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6825539568345323,
+    "learning_rate": 9.755282581475769e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.6063263781951621,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6833849728892332,
+    "validation_loss": 0.5992055983423329,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7005395683453237,
+    "learning_rate": 9.45503262094184e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.5945581257297123,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6868706429124709,
+    "validation_loss": 0.5912319535402943,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6825539568345323,
+    "learning_rate": 9.045084971874738e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.592074670088005,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6893880712625872,
+    "validation_loss": 0.584567244961965,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6969424460431655,
+    "learning_rate": 8.535533905932738e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.582039241639336,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6969403563129357,
+    "validation_loss": 0.5756675442345709,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7050359712230215,
+    "learning_rate": 7.938926261462366e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.5833128525433293,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.6973276529821844,
+    "validation_loss": 0.5800485180007467,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6870503597122302,
+    "learning_rate": 7.269952498697734e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.5707496668274877,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7052672347017815,
+    "validation_loss": 0.5647740278312628,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.710431654676259,
+    "learning_rate": 6.545084971874738e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.5660221916035476,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7120449264136328,
+    "validation_loss": 0.5765468922021578,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6960431654676259,
+    "learning_rate": 5.782172325201156e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.5542575533679989,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7188226181254841,
+    "validation_loss": 0.5637995710047029,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.6987410071942446,
+    "learning_rate": 5.000000000000001e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.5522538554197499,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7153369481022464,
+    "validation_loss": 0.5669678949194846,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7095323741007195,
+    "learning_rate": 4.217827674798848e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.540165521556513,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7310224632068164,
+    "validation_loss": 0.5614926422671448,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7122302158273381,
+    "learning_rate": 3.454915028125264e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.5357231709451107,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7333462432223082,
+    "validation_loss": 0.5506040123726824,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7221223021582733,
+    "learning_rate": 2.730047501302267e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.528013532887495,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7410921766072812,
+    "validation_loss": 0.5437079159904727,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7239208633093526,
+    "learning_rate": 2.0610737385376356e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.5270229363792355,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7393493415956622,
+    "validation_loss": 0.5657258076633481,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7095323741007195,
+    "learning_rate": 1.464466094067263e-05,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.5235373814562141,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7426413632842758,
+    "validation_loss": 0.5465027623468166,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7284172661870504,
+    "learning_rate": 9.549150281252635e-06,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.5208803388520232,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.743415956622773,
+    "validation_loss": 0.5417865975726422,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7275179856115108,
+    "learning_rate": 5.4496737905816115e-06,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.5195044232467456,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7480635166537568,
+    "validation_loss": 0.5386598974251918,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7257194244604317,
+    "learning_rate": 2.4471741852423237e-06,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.5134116224454042,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7459333849728892,
+    "validation_loss": 0.5396897734926759,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7239208633093526,
+    "learning_rate": 6.155829702431171e-07,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.5113171286632809,
+    "train_segmentation_loss": null,
+    "train_accuracy": 0.7515491866769946,
+    "validation_loss": 0.5398150313672402,
+    "validation_segmentation_loss": null,
+    "validation_accuracy": 0.7257194244604317,
+    "learning_rate": 0.0,
+    "lambda_seg": null,
+    "ignore_boundary": null,
+    "validation_foreground_iou": null,
+    "beta": 0.5,
+    "bias_layers": [
+      0,
+      1
+    ]
+  }
+]

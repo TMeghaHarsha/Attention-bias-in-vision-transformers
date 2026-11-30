@@ -1,0 +1,32 @@
+{
+  "Model_01_Ordinary_D2_Baseline": {
+    "path": "02_Final_Models/01_Ordinary_D2_Baseline/results/checkpoints/best_validation.pt",
+    "sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+    "bytes": 1868056,
+    "source_checkpoint_verified": true
+  },
+  "Model_02_Fixed_Mask_Guided_D2": {
+    "path": "02_Final_Models/02_Fixed_Mask_Guided_D2/results/checkpoints/best_validation.pt",
+    "sha256": "95e79ccbfd101f6ad895d06863743a20c96beb99c34e31b75737ac2603e2cc10",
+    "bytes": 1999906,
+    "source_checkpoint_verified": true
+  },
+  "Model_03_KL_Alignment_D2_lambda_0.40": {
+    "path": "02_Final_Models/03_KL_Alignment_D2/results/checkpoints/best_validation.pt",
+    "sha256": "6f21e00f33423a2552ec0e0024b0a25134c6ba739fafea4ef577291a980de37c",
+    "bytes": 1999906,
+    "source_checkpoint_verified": true
+  },
+  "Model_04_SM_ViT_Inspired_D2": {
+    "path": "02_Final_Models/04_SM_ViT_Inspired_D2/results/checkpoints/best_validation.pt",
+    "sha256": "f9f0946c62bbd454a868b67de745635898d97d9e7451a79ae46f38f05cca1799",
+    "bytes": 5603547,
+    "source_checkpoint_verified": true
+  },
+  "Model_05_MultiTask_lambda_seg_1.0": {
+    "path": "02_Final_Models/05_MultiTask_Segmentation_Classification_D2/results/checkpoints/multitask_lam1_seed42_best_validation.pt",
+    "sha256": "24a6ff4d3c918c079ef79be7ab89e0f75213e47c0657d14317ef3ecd1c9b9ac3",
+    "bytes": 6499837,
+    "source_checkpoint_verified": true
+  }
+}

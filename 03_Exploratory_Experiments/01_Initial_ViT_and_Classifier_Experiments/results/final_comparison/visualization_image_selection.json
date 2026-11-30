@@ -1,0 +1,56 @@
+{
+  "test_images": [
+    {
+      "filename": "keeshond_101.jpg",
+      "label": 1,
+      "trimap_filename": "keeshond_101.png"
+    },
+    {
+      "filename": "British_Shorthair_114.jpg",
+      "label": 0,
+      "trimap_filename": "British_Shorthair_114.png"
+    },
+    {
+      "filename": "yorkshire_terrier_115.jpg",
+      "label": 1,
+      "trimap_filename": "yorkshire_terrier_115.png"
+    },
+    {
+      "filename": "wheaten_terrier_49.jpg",
+      "label": 1,
+      "trimap_filename": "wheaten_terrier_49.png"
+    },
+    {
+      "filename": "boxer_65.jpg",
+      "label": 1,
+      "trimap_filename": "boxer_65.png"
+    }
+  ],
+  "training_images": [
+    {
+      "filename": "Maine_Coon_227.jpg",
+      "label": 0,
+      "trimap_filename": "Maine_Coon_227.png"
+    },
+    {
+      "filename": "Bengal_166.jpg",
+      "label": 0,
+      "trimap_filename": "Bengal_166.png"
+    },
+    {
+      "filename": "beagle_76.jpg",
+      "label": 1,
+      "trimap_filename": "beagle_76.png"
+    },
+    {
+      "filename": "basset_hound_128.jpg",
+      "label": 1,
+      "trimap_filename": "basset_hound_128.png"
+    },
+    {
+      "filename": "american_bulldog_85.jpg",
+      "label": 1,
+      "trimap_filename": "american_bulldog_85.png"
+    }
+  ]
+}

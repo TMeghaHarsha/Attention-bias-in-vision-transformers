@@ -1,0 +1,41 @@
+{
+  "purpose": "controlled_transformer_depth_sweep",
+  "layers": [
+    2,
+    3,
+    4
+  ],
+  "learned_heads_per_layer": 2,
+  "mask_guided_heads_per_layer": 1,
+  "image_size": 96,
+  "patch_size": 16,
+  "patch_grid": [
+    6,
+    6
+  ],
+  "embedding_dim": 128,
+  "split_seed": 42,
+  "epochs": 20,
+  "batch_size": 64,
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "checkpoint_selection": "highest validation accuracy under uniform mask for masked models",
+  "init_seeds": {
+    "depth2_baseline": 2101,
+    "depth2_masked": 2201,
+    "depth3_baseline": 3101,
+    "depth3_masked": 3201,
+    "depth4_baseline": 4101,
+    "depth4_masked": 4201
+  },
+  "pretrained_weights": false,
+  "device": "cpu",
+  "pairing_report": {
+    "n_images": 7390,
+    "n_paired": 7390,
+    "n_missing_trimap": 0,
+    "n_unparsable_filename": 0,
+    "missing_trimap_examples": [],
+    "unparsable_examples": []
+  }
+}

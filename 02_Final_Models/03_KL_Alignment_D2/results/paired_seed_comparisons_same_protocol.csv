@@ -1,0 +1,5 @@
+condition,contrast,n_matched_seeds,seed_values,paired_iou_differences,mean_paired_difference,sample_sd_paired_difference,descriptive_95pct_t_interval_low,descriptive_95pct_t_interval_high,wins_for_lambda_0p40,note
+uniform,0.40 minus 0.35,5,42;43;44;45;46,0.003026;0.023518;0.008750;0.004667;0.003432,0.008678973778881183,0.008599235112834289,-0.001996675134046477,0.01935462269180884,5,small-n descriptive interval; not a statistical-significance claim
+uniform,0.40 minus 0.45,5,42;43;44;45;46,-0.001498;0.070330;-0.007530;-0.004650;-0.007776,0.009775091227464783,0.03394671272744164,-0.03236856248951478,0.051918744944444345,1,small-n descriptive interval; not a statistical-significance claim
+trimap,0.40 minus 0.35,5,42;43;44;45;46,0.004717;0.031864;0.010222;0.007246;0.005115,0.01183287913040163,0.011409070748190165,-0.002331082214095944,0.025996840474899204,5,small-n descriptive interval; not a statistical-significance claim
+trimap,0.40 minus 0.45,5,42;43;44;45;46,-0.003544;0.076516;-0.008840;-0.006803;-0.003183,0.010829115546314083,0.03679476235829148,-0.034850291937900804,0.05650852303052897,1,small-n descriptive interval; not a statistical-significance claim

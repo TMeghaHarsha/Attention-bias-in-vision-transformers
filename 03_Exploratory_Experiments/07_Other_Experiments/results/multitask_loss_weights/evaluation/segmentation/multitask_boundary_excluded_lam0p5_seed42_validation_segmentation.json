@@ -1,0 +1,14 @@
+{
+  "run": "multitask_boundary_excluded_lam0p5_seed42",
+  "checkpoint": "results\\next_research_phase\\checkpoints\\multitask_vit\\multitask_boundary_excluded_lam0p5_seed42\\best_validation.pt",
+  "epoch": 18,
+  "validation_foreground_iou": 0.6162472770698876,
+  "validation_background_iou": 0.7615423292666671,
+  "validation_mean_iou": 0.6888948031682773,
+  "validation_foreground_dice": 0.762565587348848,
+  "validation_precision": 0.7220892155781604,
+  "validation_recall": 0.8078491944485158,
+  "validation_pixel_accuracy": 0.8275701860166547,
+  "boundary_excluded": true,
+  "threshold": 0.5
+}

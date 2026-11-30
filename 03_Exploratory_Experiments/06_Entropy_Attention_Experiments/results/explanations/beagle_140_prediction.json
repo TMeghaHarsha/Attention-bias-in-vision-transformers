@@ -1,0 +1,12 @@
+{
+  "model": "IEA-D2",
+  "seed": 42,
+  "image_id": "beagle_140",
+  "true_label": 1,
+  "predicted_label": 1,
+  "confidence": 0.6848810315132141,
+  "cat_probability": 0.3151189982891083,
+  "dog_probability": 0.6848810315132141,
+  "correct": true,
+  "checkpoint_epoch": 20
+}

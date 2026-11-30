@@ -1,0 +1,23 @@
+{
+  "image_id": "boxer_47",
+  "image_filename": "images\\boxer_47.jpg",
+  "trimap_filename": "trimaps\\boxer_47.png",
+  "ground_truth_class": "Dog",
+  "frozen_test_split_member": true,
+  "selection_reason": "Chosen from a deterministic random subset of 200 frozen-test dogs (candidate seed 20261112): baseline attention \u00d7 Grad-CAM placed less product mass on foreground than its area share, while all four other models placed more. Selected for visualization only, not model evaluation.",
+  "attention_cam_product_foreground_mass_by_model": {
+    "ordinary": 0.2782760113477707,
+    "mask_guided_ce_only": 0.733452171087265,
+    "kl040": 0.6160216927528381,
+    "sm_vit": 0.542574554681778,
+    "multitask": 0.3760605901479721
+  },
+  "attention_cam_product_foreground_area_ratio_by_model": {
+    "ordinary": 0.7435754349657326,
+    "mask_guided_ce_only": 1.9598420090231867,
+    "kl040": 1.6460585154951342,
+    "sm_vit": 1.4498019737484418,
+    "multitask": 1.0048635365241252
+  },
+  "trimap_role": "The trimap is displayed and used only for localization reference; it is not passed to inference. The trained mask-guided models receive their recorded uniform patch mask."
+}

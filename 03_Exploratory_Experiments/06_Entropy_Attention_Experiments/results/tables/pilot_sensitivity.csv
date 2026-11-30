@@ -1,0 +1,5 @@
+run_id,g_min,g_max,detach_gate,epochs,last_epoch,val_accuracy,val_macro_f1,all_heads_val_fg_iou,gate_clip_min_fraction,gate_clip_max_fraction
+pilot_detached_g2,0.25,2.0,True,2,2,0.704136690647482,0.6666274836775514,0.3537850198685427,0.0,0.0
+pilot_detached_g4,0.25,4.0,True,2,2,0.704136690647482,0.6666274836775514,0.3537850198685427,0.0,0.0
+pilot_detached_g8,0.25,8.0,True,2,2,0.704136690647482,0.6666274836775514,0.3537850198685427,0.0,0.0
+pilot_differentiable_g4,0.25,4.0,False,2,2,0.7059352517985612,0.6677457819931196,0.3537850198685427,0.0,0.0

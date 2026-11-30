@@ -1,0 +1,230 @@
+[
+  {
+    "config": {
+      "name": "depth2_baseline",
+      "depth": 2,
+      "masked": false,
+      "seed": 2101
+    },
+    "epochs_completed": 20,
+    "best_epoch": 15,
+    "best_validation_accuracy": 0.7184115523465704,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "19fb51e4e02f35ff8a03c0db66e6d4282b79fc76b77cf49bf76772c2ecaa951f",
+    "final_patch_weight_sha256": "2d0f50ae39f5787524dba0b0ab30a92f32a79fe7c4cc2fb2e8f7b68107141034",
+    "best_patch_weight_sha256": "35f89fc7f565485bc32890d8f1b98439ffdeeb0176404b76ce13531e6af12bd8",
+    "architecture": {
+      "architecture": "depth2_baseline",
+      "transformer_layers": 2,
+      "total_attention_heads": 2,
+      "learned_heads": 2,
+      "mask_guided_heads": 0,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 460770,
+      "mask_buffer_parameters": 0,
+      "total_buffer_elements": 194
+    },
+    "training_seconds": 196.1372196674347,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_baseline\\checkpoints\\best_validation.pt"
+    }
+  },
+  {
+    "config": {
+      "name": "depth2_masked",
+      "depth": 2,
+      "masked": true,
+      "seed": 2201
+    },
+    "epochs_completed": 20,
+    "best_epoch": 4,
+    "best_validation_accuracy": 0.6958483754512635,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "e74cd8a9db4b39b145ac8f67469a97dd3a3bc2bd326096d83f7c357906a15adc",
+    "final_patch_weight_sha256": "b6c513aceed869db0aaffe3cf9d40becece74f8817cef704fbcf799de182c3d3",
+    "best_patch_weight_sha256": "a2bed280c292862ac522a5fae465ce2421682966615cb2193fddb04d6d65af08",
+    "architecture": {
+      "architecture": "depth2_masked",
+      "transformer_layers": 2,
+      "total_attention_heads": 3,
+      "learned_heads": 2,
+      "mask_guided_heads": 1,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 477154,
+      "mask_buffer_parameters": 16384,
+      "total_buffer_elements": 16578
+    },
+    "training_seconds": 221.70582795143127,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth2_masked\\checkpoints\\best_validation.pt"
+    }
+  },
+  {
+    "config": {
+      "name": "depth3_baseline",
+      "depth": 3,
+      "masked": false,
+      "seed": 3101
+    },
+    "epochs_completed": 20,
+    "best_epoch": 15,
+    "best_validation_accuracy": 0.7102888086642599,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "3e7ebc154b8f1868703127f43de59a24e42a9c0d870e8d52ae5dbd7d290b0059",
+    "final_patch_weight_sha256": "9b84d6580bae09104b7b4348c5a5f82d7e4a24b2d269f0ff110d6c49879e6165",
+    "best_patch_weight_sha256": "d7885e39de54d27b249cbba5132994eaed0c2d8dc9bb3f0c63c2715bb74f11d8",
+    "architecture": {
+      "architecture": "depth3_baseline",
+      "transformer_layers": 3,
+      "total_attention_heads": 2,
+      "learned_heads": 2,
+      "mask_guided_heads": 0,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 593250,
+      "mask_buffer_parameters": 0,
+      "total_buffer_elements": 194
+    },
+    "training_seconds": 282.1219062805176,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_baseline\\checkpoints\\best_validation.pt"
+    }
+  },
+  {
+    "config": {
+      "name": "depth3_masked",
+      "depth": 3,
+      "masked": true,
+      "seed": 3201
+    },
+    "epochs_completed": 20,
+    "best_epoch": 8,
+    "best_validation_accuracy": 0.6714801444043321,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "20c17a4c8d5edc5e39f23e4582d7a11a3b1367e0f4699ec2be249d5f82e4fe56",
+    "final_patch_weight_sha256": "b2c80b2502c5cbd829a9e678d3a26414d9d76ea598de12cce7c349922c2fa583",
+    "best_patch_weight_sha256": "5fe6927deb66e11c1c54b2fe7266291e9b18362d6eb26a9ac0687ad04ee17662",
+    "architecture": {
+      "architecture": "depth3_masked",
+      "transformer_layers": 3,
+      "total_attention_heads": 3,
+      "learned_heads": 2,
+      "mask_guided_heads": 1,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 617826,
+      "mask_buffer_parameters": 24576,
+      "total_buffer_elements": 24770
+    },
+    "training_seconds": 247.41889929771423,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth3_masked\\checkpoints\\best_validation.pt"
+    }
+  },
+  {
+    "config": {
+      "name": "depth4_baseline",
+      "depth": 4,
+      "masked": false,
+      "seed": 4101
+    },
+    "epochs_completed": 20,
+    "best_epoch": 11,
+    "best_validation_accuracy": 0.7229241877256317,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "8f17e3febe6213f74efc00c70b72484a841fc7f97aeef7a88420e3add9de0658",
+    "final_patch_weight_sha256": "fdcfc485cc3440fe9d9f3c6d0d9e46d4e406fd9bfe0bbed1576aad5b1e8e2afb",
+    "best_patch_weight_sha256": "ec9fa3cae8d3a436563c9e5279fe0af092afc563035893288f3ed79e6a714233",
+    "architecture": {
+      "architecture": "depth4_baseline",
+      "transformer_layers": 4,
+      "total_attention_heads": 2,
+      "learned_heads": 2,
+      "mask_guided_heads": 0,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 725730,
+      "mask_buffer_parameters": 0,
+      "total_buffer_elements": 194
+    },
+    "training_seconds": 306.57995676994324,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_baseline\\checkpoints\\best_validation.pt"
+    }
+  },
+  {
+    "config": {
+      "name": "depth4_masked",
+      "depth": 4,
+      "masked": true,
+      "seed": 4201
+    },
+    "epochs_completed": 20,
+    "best_epoch": 4,
+    "best_validation_accuracy": 0.6768953068592057,
+    "loaded_pretrained_or_resumed_checkpoint": false,
+    "initial_patch_weight_sha256": "cc18e3629ff09cbda1cdeef8179b1dc3968f10449638ec69bbf007ae9aab25ea",
+    "final_patch_weight_sha256": "9e9001a0140afffe44411b1ebfa441dad25528a0f608dd3a4fc1f01ea87d1ad0",
+    "best_patch_weight_sha256": "dd2af64686adcbf898a8531742c59042a20936f7b987f25ed40d98f99a9af868",
+    "architecture": {
+      "architecture": "depth4_masked",
+      "transformer_layers": 4,
+      "total_attention_heads": 3,
+      "learned_heads": 2,
+      "mask_guided_heads": 1,
+      "embedding_dim": 128,
+      "transformer_output_shape": "(B, 36, 128)",
+      "cnn_input_shape": "(B, 128, 6, 6)",
+      "cnn_architecture": "Conv2d(128,64,3)->BN->ReLU -> Conv2d(64,32,3)->BN->ReLU -> AdaptAvgPool2d((1,1)) -> Linear(32,2)",
+      "trainable_parameters": 758498,
+      "mask_buffer_parameters": 32768,
+      "total_buffer_elements": 32962
+    },
+    "training_seconds": 336.9573173522949,
+    "checkpoints": {
+      "epoch_5": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\epoch_05.pt",
+      "epoch_10": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\epoch_10.pt",
+      "epoch_15": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\epoch_15.pt",
+      "epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\epoch_20.pt",
+      "final_epoch_20": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\final_epoch_20.pt",
+      "best_validation": "C:\\Users\\thota\\Desktop\\BTP A\\results\\phase1\\runs\\depth_experiment_20261018_123005_0db09034\\experiments\\depth4_masked\\checkpoints\\best_validation.pt"
+    }
+  }
+]

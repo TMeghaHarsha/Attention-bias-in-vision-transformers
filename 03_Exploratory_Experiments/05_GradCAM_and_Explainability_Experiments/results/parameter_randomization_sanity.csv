@@ -1,0 +1,13 @@
+sample_id,target_class,method,sanity_check,map_pearson_original_vs_randomized,checkpoint_model_unchanged
+Abyssinian_1,0,Existing Grad-CAM,randomize final classifier linear layer on deep-copied model,0.4354934008654547,True
+Abyssinian_1,0,Grad-CAM++,randomize final classifier linear layer on deep-copied model,0.37388481800672496,True
+Abyssinian_1,0,SS-Grad-CAM adaptation,randomize final classifier linear layer on deep-copied model,0.6434406759709262,True
+Abyssinian_1,0,SS-Grad-CAM++ adaptation,randomize final classifier linear layer on deep-copied model,0.6517769628551899,True
+Abyssinian_1,0,IG32,randomize final classifier linear layer on deep-copied model,0.643727215738987,True
+Abyssinian_1,0,IG64,randomize final classifier linear layer on deep-copied model,0.6446259005661107,True
+Abyssinian_1,1,Existing Grad-CAM,randomize final classifier linear layer on deep-copied model,0.915128372109506,True
+Abyssinian_1,1,Grad-CAM++,randomize final classifier linear layer on deep-copied model,0.8571306382225562,True
+Abyssinian_1,1,SS-Grad-CAM adaptation,randomize final classifier linear layer on deep-copied model,0.772523604022006,True
+Abyssinian_1,1,SS-Grad-CAM++ adaptation,randomize final classifier linear layer on deep-copied model,0.44235527117380974,True
+Abyssinian_1,1,IG32,randomize final classifier linear layer on deep-copied model,0.8634340417747062,True
+Abyssinian_1,1,IG64,randomize final classifier linear layer on deep-copied model,0.8636888943990155,True

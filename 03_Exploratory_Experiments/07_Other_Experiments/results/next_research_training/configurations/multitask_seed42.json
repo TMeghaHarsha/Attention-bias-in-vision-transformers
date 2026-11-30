@@ -1,0 +1,16 @@
+{
+  "model": "multi-task D2 ViT",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 64,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "lambda_seg": 0.5,
+  "segmentation_loss": "BCEWithLogits + soft Dice",
+  "checkpoint_selection": "highest validation classification accuracy",
+  "training_seconds": 1065.7090122999944,
+  "split_file": "experiment_A_lambda_alignment/configs/frozen_experiment_b_split_ids.json",
+  "test_used": false
+}

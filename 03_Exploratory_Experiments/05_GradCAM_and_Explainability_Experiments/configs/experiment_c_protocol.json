@@ -1,0 +1,1125 @@
+{
+  "protocol_id": "experiment_C_multiseed_remedies_explanations_20261028_01",
+  "status": "prepared_not_executed",
+  "frozen_input_root": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02",
+  "required_output_root": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01",
+  "split_source": "frozen_input_root/config/experiment_b_split_ids.json",
+  "split_counts": {
+    "train": 5164,
+    "validation": 1112,
+    "test": 1114
+  },
+  "seeds": [
+    42,
+    43,
+    44
+  ],
+  "training": {
+    "epochs": 20,
+    "batch_size": 64,
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "scheduler": "cosine",
+    "model_selection": "best validation accuracy; ordinary inference for baseline and Uniform inference for masked model",
+    "new_remedy_checkpoint_tie_break": "strict validation-accuracy improvement only; if multiple epochs tie, retain the earliest epoch",
+    "frozen_cross_entropy_controls": "Reuse the six saved Experiment B best-validation checkpoints unchanged; they use the same corrected split, seeds, architectures, and validation-accuracy selection criterion, and are read-only controls.",
+    "class_weights": "inverse frequency computed from corrected training split only",
+    "sampler": "inverse class-frequency WeightedRandomSampler, replacement=true, samples per epoch=train split size"
+  },
+  "threshold_rule": {
+    "validation_only": true,
+    "dog_probability_grid": {
+      "start": 0.1,
+      "stop": 0.9,
+      "step": 0.01,
+      "include": 0.5
+    },
+    "objective": "maximize Cat recall subject to validation macro-F1 >= argmax validation macro-F1 - 0.01",
+    "tie_break": [
+      "higher Cat recall",
+      "higher macro-F1",
+      "higher accuracy",
+      "threshold closest to 0.50",
+      "smaller threshold"
+    ],
+    "test_metrics": "argmax and validation_cat_recall_constrained are separate results"
+  },
+  "class_weight_rule": "Cat and Dog weights are n_train/(2*n_class); only training labels are used.",
+  "inference_conditions": {
+    "ordinary": "ordinary baseline, no mask",
+    "uniform": "masked model receives the fixed uniform 1/36 mask distribution",
+    "trimap": "masked model receives GT foreground occupancy; privileged oracle diagnostic, never combined with ordinary/Uniform deployment results"
+  },
+  "training_matrix": [
+    {
+      "run_name": "reference_baseline_cross_entropy_seed42",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "cross_entropy_control",
+      "seed": 42,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed42\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "reference_baseline_class_weighted_ce_seed42",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "class_weighted_ce",
+      "seed": 42,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed42\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "reference_baseline_balanced_sampler_seed42",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "balanced_sampler",
+      "seed": 42,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed42\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_cross_entropy_seed42",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "cross_entropy_control",
+      "seed": 42,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed42\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "lambda_0p00_class_weighted_ce_seed42",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "class_weighted_ce",
+      "seed": 42,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed42\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_balanced_sampler_seed42",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "balanced_sampler",
+      "seed": 42,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed42\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "reference_baseline_cross_entropy_seed43",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "cross_entropy_control",
+      "seed": 43,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed43\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "reference_baseline_class_weighted_ce_seed43",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "class_weighted_ce",
+      "seed": 43,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed43\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "reference_baseline_balanced_sampler_seed43",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "balanced_sampler",
+      "seed": 43,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed43\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_cross_entropy_seed43",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "cross_entropy_control",
+      "seed": 43,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed43\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "lambda_0p00_class_weighted_ce_seed43",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "class_weighted_ce",
+      "seed": 43,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed43\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_balanced_sampler_seed43",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "balanced_sampler",
+      "seed": 43,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed43\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "reference_baseline_cross_entropy_seed44",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "cross_entropy_control",
+      "seed": 44,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed44\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "reference_baseline_class_weighted_ce_seed44",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "class_weighted_ce",
+      "seed": 44,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed44\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "reference_baseline_balanced_sampler_seed44",
+      "architecture": "reference_baseline",
+      "lambda": null,
+      "remedy": "balanced_sampler",
+      "seed": 44,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed44\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_cross_entropy_seed44",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "cross_entropy_control",
+      "seed": 44,
+      "training_required": false,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed44\\best_validation.pt",
+      "checkpoint_source": "frozen Experiment B input"
+    },
+    {
+      "run_name": "lambda_0p00_class_weighted_ce_seed44",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "class_weighted_ce",
+      "seed": 44,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed44\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    },
+    {
+      "run_name": "lambda_0p00_balanced_sampler_seed44",
+      "architecture": "two_head_masked",
+      "lambda": 0,
+      "remedy": "balanced_sampler",
+      "seed": 44,
+      "training_required": true,
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed44\\best_validation.pt",
+      "checkpoint_source": "new Experiment C output"
+    }
+  ],
+  "counts": {
+    "model_seed_training_cells": 18,
+    "new_training_runs": 12,
+    "reused_control_checkpoints": 6,
+    "classification_inference_cells": 27,
+    "explanation_faithfulness_cells": 27,
+    "expected_classification_result_rows": 54,
+    "expected_classification_prediction_rows": 60156
+  },
+  "validation_explanation_ids": [
+    "Abyssinian_160",
+    "Siamese_125",
+    "Sphynx_49",
+    "Egyptian_Mau_86",
+    "Birman_79",
+    "Birman_130",
+    "Egyptian_Mau_124",
+    "Sphynx_24",
+    "Birman_4",
+    "Persian_9",
+    "Siamese_114",
+    "Birman_24",
+    "Ragdoll_92",
+    "Persian_53",
+    "Ragdoll_119",
+    "Russian_Blue_174",
+    "British_Shorthair_193",
+    "Egyptian_Mau_136",
+    "Birman_186",
+    "Birman_148",
+    "staffordshire_bull_terrier_185",
+    "yorkshire_terrier_53",
+    "keeshond_31",
+    "leonberger_32",
+    "great_pyrenees_4",
+    "pomeranian_132",
+    "german_shorthaired_183",
+    "keeshond_106",
+    "basset_hound_2",
+    "yorkshire_terrier_89",
+    "english_setter_7",
+    "japanese_chin_80",
+    "pomeranian_117",
+    "havanese_23",
+    "keeshond_195",
+    "boxer_191",
+    "english_cocker_spaniel_178",
+    "american_bulldog_2",
+    "miniature_pinscher_9",
+    "samoyed_103"
+  ],
+  "explanation_test_ids": [
+    "keeshond_101",
+    "British_Shorthair_114",
+    "yorkshire_terrier_115",
+    "wheaten_terrier_49",
+    "boxer_65",
+    "Bengal_103",
+    "Bengal_105",
+    "Persian_125",
+    "Abyssinian_207",
+    "Bombay_85",
+    "Ragdoll_196",
+    "Birman_111",
+    "Maine_Coon_205",
+    "Sphynx_30",
+    "British_Shorthair_158",
+    "Russian_Blue_186",
+    "Siamese_122",
+    "Persian_47",
+    "Russian_Blue_96",
+    "Persian_71",
+    "Sphynx_46",
+    "Ragdoll_121",
+    "Ragdoll_115",
+    "Ragdoll_54",
+    "Persian_270",
+    "Siamese_161",
+    "Siamese_14",
+    "Ragdoll_73",
+    "Persian_135",
+    "Persian_88",
+    "Abyssinian_206",
+    "Abyssinian_50",
+    "Ragdoll_140",
+    "Persian_200",
+    "Birman_150",
+    "Sphynx_70",
+    "Bengal_42",
+    "Persian_174",
+    "Birman_15",
+    "Egyptian_Mau_151",
+    "British_Shorthair_60",
+    "Maine_Coon_195",
+    "British_Shorthair_139",
+    "Bengal_97",
+    "Siamese_81",
+    "Abyssinian_182",
+    "Bombay_70",
+    "Sphynx_105",
+    "Ragdoll_184",
+    "Bengal_35",
+    "Abyssinian_72",
+    "Persian_5",
+    "Egyptian_Mau_182",
+    "Abyssinian_25",
+    "english_setter_121",
+    "american_pit_bull_terrier_172",
+    "keeshond_108",
+    "great_pyrenees_100",
+    "great_pyrenees_41",
+    "american_bulldog_198",
+    "shiba_inu_128",
+    "pomeranian_156",
+    "english_setter_92",
+    "keeshond_150",
+    "keeshond_53",
+    "english_cocker_spaniel_125",
+    "chihuahua_192",
+    "wheaten_terrier_32",
+    "chihuahua_48",
+    "staffordshire_bull_terrier_35",
+    "staffordshire_bull_terrier_31",
+    "pug_85",
+    "pug_38",
+    "japanese_chin_121",
+    "great_pyrenees_168",
+    "pomeranian_82",
+    "basset_hound_102",
+    "keeshond_158",
+    "beagle_90",
+    "yorkshire_terrier_168",
+    "havanese_132",
+    "staffordshire_bull_terrier_125",
+    "english_setter_178",
+    "samoyed_104",
+    "boxer_99",
+    "chihuahua_62",
+    "pug_64",
+    "shiba_inu_94",
+    "staffordshire_bull_terrier_87",
+    "miniature_pinscher_125",
+    "scottish_terrier_71",
+    "yorkshire_terrier_88",
+    "wheaten_terrier_134",
+    "pomeranian_101",
+    "pug_7",
+    "keeshond_14",
+    "yorkshire_terrier_87",
+    "wheaten_terrier_141",
+    "american_bulldog_84",
+    "pug_158"
+  ],
+  "explanation_test_subset": {
+    "n": 100,
+    "cats": 50,
+    "dogs": 50,
+    "selection": "exact IDs recovered from both saved Experiment B explanation artifacts; includes all five continuity examples",
+    "continuity_ids": [
+      "keeshond_101",
+      "British_Shorthair_114",
+      "yorkshire_terrier_115",
+      "wheaten_terrier_49",
+      "boxer_65"
+    ]
+  },
+  "localization_threshold_rule": "Use the fixed 40-image validation subset above; select each map threshold by validation IoU using the saved Experiment B 19-point threshold grid (0.05 to 0.95). Freeze per run/method/inference condition before test scoring.",
+  "faithfulness": {
+    "test_ids_ref": "explanation_test_ids",
+    "replacement": "zero in normalized input space (ImageNet mean color)",
+    "patch_grid": "6x6 (36 patches)",
+    "fractions": "11 fixed points from 0 through 36 patches",
+    "target_class": "ground truth for every method",
+    "random_control": "seeded random patch order per image",
+    "summary": "deletion/insertion AUC and paired image-bootstrap 95% intervals",
+    "trimap_policy": "GT Trimap held fixed for all image perturbations; this estimates conditional oracle-input faithfulness only."
+  },
+  "statistical_summary": "Report all per-seed values, mean and sample SD across seeds, class-stratified results, paired differences against the architecture-matched cross-entropy control, and paired image bootstrap intervals using identical test IDs. Treat three-seed uncertainty as descriptive; do not claim a definitive population-level remedy effect.",
+  "test_leakage_controls": [
+    "No model, checkpoint, threshold, method, or subset selection from test metrics.",
+    "Classification uses the full frozen test split only for final scoring.",
+    "Explanation/faithfulness uses only the fixed IDs listed here; attribution thresholds use only the fixed validation IDs listed here.",
+    "Report ordinary, Uniform, and privileged Trimap outcomes separately."
+  ],
+  "evaluation_cells": [
+    {
+      "cell_id": "reference_baseline_cross_entropy_seed42__ordinary",
+      "run_name": "reference_baseline_cross_entropy_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed42\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_class_weighted_ce_seed42__ordinary",
+      "run_name": "reference_baseline_class_weighted_ce_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed42\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_balanced_sampler_seed42__ordinary",
+      "run_name": "reference_baseline_balanced_sampler_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed42\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed42__uniform",
+      "run_name": "lambda_0p00_cross_entropy_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed42\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed42__trimap",
+      "run_name": "lambda_0p00_cross_entropy_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed42\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed42__uniform",
+      "run_name": "lambda_0p00_class_weighted_ce_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed42\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed42__trimap",
+      "run_name": "lambda_0p00_class_weighted_ce_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed42\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed42__uniform",
+      "run_name": "lambda_0p00_balanced_sampler_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed42\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed42__trimap",
+      "run_name": "lambda_0p00_balanced_sampler_seed42",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed42\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "reference_baseline_cross_entropy_seed43__ordinary",
+      "run_name": "reference_baseline_cross_entropy_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed43\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_class_weighted_ce_seed43__ordinary",
+      "run_name": "reference_baseline_class_weighted_ce_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed43\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_balanced_sampler_seed43__ordinary",
+      "run_name": "reference_baseline_balanced_sampler_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed43\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed43__uniform",
+      "run_name": "lambda_0p00_cross_entropy_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed43\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed43__trimap",
+      "run_name": "lambda_0p00_cross_entropy_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed43\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed43__uniform",
+      "run_name": "lambda_0p00_class_weighted_ce_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed43\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed43__trimap",
+      "run_name": "lambda_0p00_class_weighted_ce_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed43\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed43__uniform",
+      "run_name": "lambda_0p00_balanced_sampler_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed43\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed43__trimap",
+      "run_name": "lambda_0p00_balanced_sampler_seed43",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed43\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "reference_baseline_cross_entropy_seed44__ordinary",
+      "run_name": "reference_baseline_cross_entropy_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\reference_baseline_seed44\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_class_weighted_ce_seed44__ordinary",
+      "run_name": "reference_baseline_class_weighted_ce_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_class_weighted_ce_seed44\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "reference_baseline_balanced_sampler_seed44__ordinary",
+      "run_name": "reference_baseline_balanced_sampler_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\reference_baseline_balanced_sampler_seed44\\best_validation.pt",
+      "inference_condition": "ordinary",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed44__uniform",
+      "run_name": "lambda_0p00_cross_entropy_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed44\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_cross_entropy_seed44__trimap",
+      "run_name": "lambda_0p00_cross_entropy_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_B_validation_faithfulness_20261028_02\\checkpoints\\lambda_0p00_seed44\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed44__uniform",
+      "run_name": "lambda_0p00_class_weighted_ce_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed44\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_class_weighted_ce_seed44__trimap",
+      "run_name": "lambda_0p00_class_weighted_ce_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_class_weighted_ce_seed44\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed44__uniform",
+      "run_name": "lambda_0p00_balanced_sampler_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed44\\best_validation.pt",
+      "inference_condition": "uniform",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Not applicable"
+    },
+    {
+      "cell_id": "lambda_0p00_balanced_sampler_seed44__trimap",
+      "run_name": "lambda_0p00_balanced_sampler_seed44",
+      "checkpoint_path": "C:\\Users\\thota\\Desktop\\BTP A\\results\\experiment_C_multiseed_remedies_explanations_20261028_01\\checkpoints\\remedies\\lambda_0p00_balanced_sampler_seed44\\best_validation.pt",
+      "inference_condition": "trimap",
+      "localization_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "integrated_gradients_absolute"
+      ],
+      "faithfulness_methods": [
+        "learned_attention",
+        "attention_rollout",
+        "pre_value_gradcam",
+        "post_attention_gradcam",
+        "integrated_gradients_positive",
+        "random_control"
+      ],
+      "test_image_ids_ref": "explanation_test_ids",
+      "test_image_count": 100,
+      "target_class": "ground_truth",
+      "trimap_perturbation_policy": "Hold the ground-truth Trimap input fixed while deleting/inserting image patches; report as privileged, mask-conditioned faithfulness."
+    }
+  ]
+}
+

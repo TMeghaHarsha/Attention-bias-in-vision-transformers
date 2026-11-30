@@ -1,0 +1,41 @@
+{
+  "seed": 42,
+  "selection_method": "first_3_cats_first_2_dogs_sorted_by_filename",
+  "test_images": [
+    {
+      "filename": "Abyssinian_10.jpg",
+      "label": 0,
+      "label_name": "cat",
+      "image_path": "images\\Abyssinian_10.jpg",
+      "trimap_path": "trimaps\\Abyssinian_10.png"
+    },
+    {
+      "filename": "Abyssinian_102.jpg",
+      "label": 0,
+      "label_name": "cat",
+      "image_path": "images\\Abyssinian_102.jpg",
+      "trimap_path": "trimaps\\Abyssinian_102.png"
+    },
+    {
+      "filename": "Abyssinian_107.jpg",
+      "label": 0,
+      "label_name": "cat",
+      "image_path": "images\\Abyssinian_107.jpg",
+      "trimap_path": "trimaps\\Abyssinian_107.png"
+    },
+    {
+      "filename": "american_bulldog_105.jpg",
+      "label": 1,
+      "label_name": "dog",
+      "image_path": "images\\american_bulldog_105.jpg",
+      "trimap_path": "trimaps\\american_bulldog_105.png"
+    },
+    {
+      "filename": "american_bulldog_12.jpg",
+      "label": 1,
+      "label_name": "dog",
+      "image_path": "images\\american_bulldog_12.jpg",
+      "trimap_path": "trimaps\\american_bulldog_12.png"
+    }
+  ]
+}

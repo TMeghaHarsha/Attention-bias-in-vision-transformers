@@ -1,0 +1,19 @@
+{
+  "best_epoch": 18,
+  "best_validation_accuracy": 0.7212230215827338,
+  "validation_foreground_iou_at_best_epoch": 0.5296981441618497,
+  "final_epoch_validation_accuracy": 0.7203237410071942,
+  "final_epoch_validation_foreground_iou": 0.5300884057478433,
+  "parameters_total": 534755,
+  "parameters_trainable": 534755,
+  "training_seconds": 1065.7090122999944,
+  "test_evaluated": false,
+  "best_checkpoint": {
+    "sha256": "4de1418a0d591d875744191fb82731d893aedf0bc47130a3aef84410837d22b7",
+    "bytes": 6499709
+  },
+  "final_checkpoint": {
+    "sha256": "62df124c22771ebd162d0da23df144336c8fadd898afd3eba942156ff8989749",
+    "bytes": 6497784
+  }
+}

@@ -1,6 +1,0 @@
-__pycache__/
-*.py[cod]
-*.log
-
-# Keep the local Oxford-IIIT Pet dataset outside Git history.
-images/

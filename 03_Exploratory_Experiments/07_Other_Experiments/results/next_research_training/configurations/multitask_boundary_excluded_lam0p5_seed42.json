@@ -1,0 +1,22 @@
+{
+  "model": "multitask",
+  "seed": 42,
+  "epochs": 20,
+  "batch_size": 64,
+  "lambda_seg": 0.5,
+  "ignore_boundary": true,
+  "beta": 0.5,
+  "bias_layers": [
+    0,
+    1
+  ],
+  "run_id": "multitask_boundary_excluded_lam0p5_seed42",
+  "optimizer": "AdamW",
+  "lr": 0.0001,
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "training_seconds": 609.8040447999956,
+  "best_epoch": 18,
+  "best_validation_accuracy": 0.7212230215827338,
+  "test_used": false
+}

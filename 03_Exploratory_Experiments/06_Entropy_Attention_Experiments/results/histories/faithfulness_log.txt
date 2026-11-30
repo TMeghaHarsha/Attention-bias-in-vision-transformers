@@ -1,0 +1,1 @@
+{"localization_rows": 30, "faithfulness_rows": 20, "curve_points": 740}

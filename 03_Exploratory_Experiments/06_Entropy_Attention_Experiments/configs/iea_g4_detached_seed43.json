@@ -1,0 +1,27 @@
+{
+  "run_id": "iea_g4_detached_seed43",
+  "seed": 43,
+  "epochs": 20,
+  "batch_size": 64,
+  "g_max": 4.0,
+  "detach": true,
+  "strength": 1.0,
+  "lr": 0.0001,
+  "g_min": 0.25,
+  "epsilon": 1e-08,
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "scheduler": "CosineAnnealingLR",
+  "training_seconds": 589.3778562999942,
+  "best_epoch": 20,
+  "best_validation_macro_f1": 0.6986184971945091,
+  "initialization_checkpoint": "experiment_A_lambda_alignment\\checkpoints\\reference_baseline_seed43\\best_validation.pt",
+  "initialization_sha256": "37e5e6d018248a62d8db7a75ec4ffaad60f29a76f3bdbb0d6a348c6100568434",
+  "split_manifest": "experiment_A_lambda_alignment\\configs\\frozen_experiment_b_split_ids.json",
+  "split_counts": {
+    "train": 5164,
+    "validation": 1112,
+    "test": 1114
+  },
+  "test_used": false
+}

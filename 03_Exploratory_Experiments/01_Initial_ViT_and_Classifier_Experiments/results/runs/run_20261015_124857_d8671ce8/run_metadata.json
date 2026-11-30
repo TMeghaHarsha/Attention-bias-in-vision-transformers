@@ -1,0 +1,47 @@
+{
+  "run_id": "run_20261015_124857_d8671ce8",
+  "timestamp": "20261015_124857",
+  "unique_id": "d8671ce8",
+  "status": "explanation_evaluation_complete",
+  "models": [
+    "one_head_baseline",
+    "one_head_masked",
+    "two_head_baseline",
+    "two_head_masked"
+  ],
+  "epochs": 20,
+  "checkpoint_epochs": [
+    5,
+    10,
+    15,
+    20
+  ],
+  "dataset": {
+    "total_samples": 7390,
+    "train_size": 5173,
+    "val_size": 1108,
+    "test_size": 1109,
+    "split_seed": 42
+  },
+  "architecture": {
+    "img_size": 96,
+    "patch_size": 16,
+    "grid": 6,
+    "num_patches": 36,
+    "embed_dim": 128,
+    "num_layers": 2,
+    "num_classes": 2
+  },
+  "explanation_methods": [
+    "raw_attention",
+    "attention_rollout",
+    "pre_value_gradcam",
+    "pre_layer_input_gradcam",
+    "post_attention_gradcam",
+    "integrated_gradients"
+  ],
+  "training_completed_at": "2026-10-15T13:05:06.512866",
+  "classification_evaluation_completed_at": "2026-10-15T14:57:35.539559",
+  "explanation_evaluation_completed_at": "2026-10-16T11:54:36.499697",
+  "verification_completed_at": "{\"__type__\": \"datetime\", \"value\": \"now\"}"
+}

@@ -1,0 +1,647 @@
+{
+  "dataset": "Oxford-IIIT Pets",
+  "pairing": {
+    "n_images": 7390,
+    "n_paired": 7390,
+    "n_missing_trimap": 0,
+    "n_unparsable_filename": 0,
+    "missing_trimap_examples": [],
+    "unparsable_examples": []
+  },
+  "label_mapping": {
+    "cat": 0,
+    "dog": 1
+  },
+  "trimap_rule": "1 foreground, 2 background, 3 boundary excluded",
+  "original_seed42_counts": {
+    "train": {
+      "Cat": 1680,
+      "Dog": 3493,
+      "total": 5173
+    },
+    "validation": {
+      "Cat": 360,
+      "Dog": 748,
+      "total": 1108
+    },
+    "test": {
+      "Cat": 360,
+      "Dog": 749,
+      "total": 1109
+    }
+  },
+  "original_exact_cross_split_duplicate_groups": [
+    {
+      "sha256": "37f2541d158a409457ed7794dfdae7eed0bf22563c95558ef0ef1d8c02b800fc",
+      "members": [
+        [
+          "train",
+          "Bombay_100.jpg"
+        ],
+        [
+          "train",
+          "Bombay_11.jpg"
+        ],
+        [
+          "test",
+          "Bombay_192.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "775ba1bf8a1e9e529b93179b2182fd1095e37c98ece334d099f2c4b6af8f25a3",
+      "members": [
+        [
+          "validation",
+          "Bombay_102.jpg"
+        ],
+        [
+          "train",
+          "Bombay_203.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "695734f206c62b58fa63b823c0656527d1ade30919d7638aa4871c23fd3f9a72",
+      "members": [
+        [
+          "train",
+          "Bombay_109.jpg"
+        ],
+        [
+          "validation",
+          "Bombay_206.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "810d249f0fd401956b0b1f77fa34c58986bb498b0e35dacb44b77f775f33ea11",
+      "members": [
+        [
+          "test",
+          "Bombay_121.jpg"
+        ],
+        [
+          "train",
+          "Bombay_210.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "a202d2982419e7d7f9e8b2646c973a0489dbc795e7cc4b2ae8717d22198eb3d5",
+      "members": [
+        [
+          "validation",
+          "Bombay_131.jpg"
+        ],
+        [
+          "train",
+          "Bombay_217.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "3db964475a9855c40f9296745e4b9495d7669fe66f412c228391569ea893e6a6",
+      "members": [
+        [
+          "test",
+          "Bombay_185.jpg"
+        ],
+        [
+          "train",
+          "Bombay_190.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "de20c5234b25c3c71f0c8919994c575d7c2400ba7fe1a19aabed7d2b45352b5f",
+      "members": [
+        [
+          "test",
+          "Bombay_193.jpg"
+        ],
+        [
+          "validation",
+          "Bombay_22.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "2c69d7a08979e5e5fec5158fd0c6fe76187bf88d8bfd35ce16bee5f68d562431",
+      "members": [
+        [
+          "validation",
+          "Bombay_194.jpg"
+        ],
+        [
+          "train",
+          "Bombay_32.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "4d140eb6b94cf6552b8957669d638303643c83f2fd1cfe8a2c9188159fc4ffa2",
+      "members": [
+        [
+          "test",
+          "Bombay_201.jpg"
+        ],
+        [
+          "train",
+          "Bombay_92.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "3114e116b62af2bf18bb63a3f7b3df1cff609b219a3709c794bc8b531556f1f2",
+      "members": [
+        [
+          "train",
+          "Egyptian_Mau_210.jpg"
+        ],
+        [
+          "test",
+          "Egyptian_Mau_41.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "699936fea3ad7ab41a3793e6a66f4620725990cdcfd356a790a84368462380f4",
+      "members": [
+        [
+          "validation",
+          "boxer_114.jpg"
+        ],
+        [
+          "train",
+          "boxer_82.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "2e0b444c16a1e068aeb6fc8e7bdb178fceb9f55c37ef916a08559550f7d4e30a",
+      "members": [
+        [
+          "train",
+          "english_cocker_spaniel_151.jpg"
+        ],
+        [
+          "test",
+          "english_cocker_spaniel_162.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "564c7902eaa7420834295cf1eddf5e2c75f0f3c9cfcfad052d66149e722f778c",
+      "members": [
+        [
+          "test",
+          "english_cocker_spaniel_152.jpg"
+        ],
+        [
+          "train",
+          "english_cocker_spaniel_163.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "60fadf8481e085cfbf3ecc4772f86ad0ba9680e083a672d16d174c252d4c1d96",
+      "members": [
+        [
+          "train",
+          "keeshond_54.jpg"
+        ],
+        [
+          "validation",
+          "keeshond_59.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "452ed5f70cebc99ee967c185fda46fb8d7f6965707a0bfc4f4c352f4ae409092",
+      "members": [
+        [
+          "validation",
+          "newfoundland_137.jpg"
+        ],
+        [
+          "train",
+          "newfoundland_153.jpg"
+        ]
+      ]
+    },
+    {
+      "sha256": "4d437c47153579b11fcdf9186007f1f6af6d7e648a25c09ee1bdcde584b8a4fb",
+      "members": [
+        [
+          "train",
+          "newfoundland_139.jpg"
+        ],
+        [
+          "test",
+          "newfoundland_155.jpg"
+        ]
+      ]
+    }
+  ],
+  "original_dhash_hamming_le_2_candidate_count": 45,
+  "original_dhash_candidate_examples": [
+    {
+      "split_a": "train",
+      "image_a": "Abyssinian_24.jpg",
+      "split_b": "validation",
+      "image_b": "Abyssinian_56.jpg",
+      "hamming": 2,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Abyssinian_40.jpg",
+      "split_b": "validation",
+      "image_b": "Abyssinian_63.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Abyssinian_99.jpg",
+      "split_b": "validation",
+      "image_b": "Abyssinian_151.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_109.jpg",
+      "split_b": "validation",
+      "image_b": "Bombay_206.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_150.jpg",
+      "split_b": "validation",
+      "image_b": "Bombay_136.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_203.jpg",
+      "split_b": "validation",
+      "image_b": "Bombay_102.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_217.jpg",
+      "split_b": "validation",
+      "image_b": "Bombay_131.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_32.jpg",
+      "split_b": "validation",
+      "image_b": "Bombay_194.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Siamese_203.jpg",
+      "split_b": "validation",
+      "image_b": "Siamese_196.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "boxer_82.jpg",
+      "split_b": "validation",
+      "image_b": "boxer_114.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "german_shorthaired_150.jpg",
+      "split_b": "validation",
+      "image_b": "german_shorthaired_3.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "japanese_chin_188.jpg",
+      "split_b": "validation",
+      "image_b": "japanese_chin_78.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "japanese_chin_200.jpg",
+      "split_b": "validation",
+      "image_b": "japanese_chin_187.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "japanese_chin_88.jpg",
+      "split_b": "validation",
+      "image_b": "japanese_chin_140.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_104.jpg",
+      "split_b": "validation",
+      "image_b": "keeshond_170.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_140.jpg",
+      "split_b": "validation",
+      "image_b": "keeshond_97.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_54.jpg",
+      "split_b": "validation",
+      "image_b": "keeshond_59.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_99.jpg",
+      "split_b": "validation",
+      "image_b": "keeshond_152.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "leonberger_189.jpg",
+      "split_b": "validation",
+      "image_b": "leonberger_2.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "newfoundland_153.jpg",
+      "split_b": "validation",
+      "image_b": "newfoundland_137.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Abyssinian_5.jpg",
+      "split_b": "test",
+      "image_b": "Abyssinian_87.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_100.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_192.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_11.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_192.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_157.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_113.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_190.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_185.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_210.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_121.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_79.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_97.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Bombay_92.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_201.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "British_Shorthair_278.jpg",
+      "split_b": "test",
+      "image_b": "British_Shorthair_160.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "Egyptian_Mau_210.jpg",
+      "split_b": "test",
+      "image_b": "Egyptian_Mau_41.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "Egyptian_Mau_3.jpg",
+      "split_b": "test",
+      "image_b": "Egyptian_Mau_167.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "american_pit_bull_terrier_177.jpg",
+      "split_b": "test",
+      "image_b": "great_pyrenees_118.jpg",
+      "hamming": 2,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "english_cocker_spaniel_151.jpg",
+      "split_b": "test",
+      "image_b": "english_cocker_spaniel_162.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "english_cocker_spaniel_163.jpg",
+      "split_b": "test",
+      "image_b": "english_cocker_spaniel_152.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "japanese_chin_20.jpg",
+      "split_b": "test",
+      "image_b": "japanese_chin_176.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_162.jpg",
+      "split_b": "test",
+      "image_b": "keeshond_101.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "keeshond_175.jpg",
+      "split_b": "test",
+      "image_b": "keeshond_27.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "train",
+      "image_a": "newfoundland_139.jpg",
+      "split_b": "test",
+      "image_b": "newfoundland_155.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "train",
+      "image_a": "scottish_terrier_94.jpg",
+      "split_b": "test",
+      "image_b": "scottish_terrier_78.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "validation",
+      "image_a": "Bombay_22.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_193.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": true
+    },
+    {
+      "split_a": "validation",
+      "image_a": "Bombay_38.jpg",
+      "split_b": "test",
+      "image_b": "Bombay_57.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "validation",
+      "image_a": "Egyptian_Mau_7.jpg",
+      "split_b": "test",
+      "image_b": "Egyptian_Mau_139.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "validation",
+      "image_a": "great_pyrenees_95.jpg",
+      "split_b": "test",
+      "image_b": "Abyssinian_113.jpg",
+      "hamming": 1,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "validation",
+      "image_a": "japanese_chin_158.jpg",
+      "split_b": "test",
+      "image_b": "japanese_chin_81.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    },
+    {
+      "split_a": "validation",
+      "image_a": "japanese_chin_85.jpg",
+      "split_b": "test",
+      "image_b": "japanese_chin_137.jpg",
+      "hamming": 0,
+      "exact_file_duplicate": false
+    }
+  ],
+  "corrected_split_method": "StratifiedGroupKFold(n_splits=20, shuffle=True, random_state=42), folds 1-14 train, 15-17 validation, 18-20 test; groups union SHA-256 exact duplicates and visually verified low-dHash cross-split duplicate frames. The five continuity examples and linked copies are assigned to test.",
+  "corrected_split_counts": {
+    "train": {
+      "Cat": 1673,
+      "Dog": 3491,
+      "total": 5164
+    },
+    "validation": {
+      "Cat": 366,
+      "Dog": 746,
+      "total": 1112
+    },
+    "test": {
+      "Cat": 361,
+      "Dog": 753,
+      "total": 1114
+    }
+  },
+  "corrected_split_dog_to_cat_ratio": 2.086670651524208,
+  "cross_split_sha_groups": false,
+  "dhash_method": "grayscale 9x8 difference hash; cross-split Hamming <=2 candidates; heuristic only",
+  "manual_dhash_review": {
+    "candidate_pairs": 45,
+    "grouped_as_near_duplicates": 43,
+    "rejected_hash_collisions": 2,
+    "review_table": "tables/duplicate_review.csv",
+    "review_contact_sheet": "config/dhash_near_candidate_sheet.png"
+  },
+  "corrected_split_groups_cross": false,
+  "verified_near_duplicate_components": 7334,
+  "continuity_test_ids": [
+    "keeshond_101",
+    "British_Shorthair_114",
+    "yorkshire_terrier_115",
+    "wheaten_terrier_49",
+    "boxer_65"
+  ]
+}

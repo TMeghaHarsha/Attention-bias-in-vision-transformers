@@ -1,0 +1,151 @@
+{
+  "experiment": "Inverse-Entropy Attention D2 (IEA-D2)",
+  "status": "complete: baseline validation diagnostic, unit tests, pilot sensitivity, three 20-epoch seeds, held-out test classification and attention evaluation, fixed-five explanations/faithfulness, six-model comparison and report",
+  "protocol": {
+    "architecture": "custom D2 96x96 RGB; patch16; row-major 6x6; dim128; 2 layers x 2 heads; no CLS; CNN classifier",
+    "gate": "g=clamp(1/(H+1e-8),0.25,4.0).detach(); S_modified=g*S; A=softmax(S_modified); O=A@V",
+    "loss": "cross-entropy only",
+    "optimizer": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 64,
+    "epochs": 20,
+    "scheduler": "CosineAnnealingLR",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "device": "CPU; torch 2.10.0+cpu; CUDA unavailable",
+    "split_manifest": "experiment_A_lambda_alignment/configs/frozen_experiment_b_split_ids.json",
+    "split_counts": {
+      "train": 5164,
+      "validation": 1112,
+      "test": 1114
+    },
+    "test_mask_input": false,
+    "test_model_selection": false
+  },
+  "baseline_entropy_diagnostic": {
+    "checkpoint_sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+    "validation_images": 1112,
+    "queries_per_head": 40032,
+    "trimap_labels": {
+      "foreground": 1,
+      "background": 2,
+      "uncertain_excluded": 3
+    },
+    "summary_csv": "results/next_research_phase/entropy_attention/entropy_diagnostics/baseline_entropy_summary.csv",
+    "query_rows_csv": "results/next_research_phase/entropy_attention/entropy_diagnostics/query_entropy.csv",
+    "ground_truth_used_only_for_diagnostic": true
+  },
+  "unit_tests": {
+    "path": "results/next_research_phase/entropy_attention/tests/test_entropy_attention.py",
+    "status": "3 passed",
+    "covers": [
+      "uniform/concentrated entropy ordering",
+      "inverse entropy ordering",
+      "gate clipping bounds",
+      "unit gate and inactive ordinary-equivalence",
+      "shape invariants",
+      "attention row sums",
+      "finite entropy/gate/logits/gradients",
+      "nonzero Q/K/V gradients"
+    ]
+  },
+  "pilot_sensitivity": {
+    "runs": [
+      "pilot_detached_g2",
+      "pilot_detached_g4",
+      "pilot_detached_g8",
+      "pilot_differentiable_g4"
+    ],
+    "epochs": 2,
+    "validation_only": true,
+    "selection": "Detached primary gate setting: g_max=4. Pilot duration was insufficient to select by performance; the upper gate clip was not activated during the pilot."
+  },
+  "selected_configuration": {
+    "g_min": 0.25,
+    "g_max": 4,
+    "epsilon": 1E-08,
+    "detach_gate": true,
+    "strength": 1.0
+  },
+  "completed_primary_seeds": {
+    "42": {
+      "checkpoint": "results/next_research_phase/entropy_attention/checkpoints/iea_g4_detached_seed42/best_validation.pt",
+      "checkpoint_sha256": "17239e2c20da488b74df646a51a3c799bdda9d12ac645f47b177ad16b4b8241f",
+      "bytes": 5603675,
+      "best_epoch": 20,
+      "best_validation_macro_f1": 0.7160334174555587,
+      "training_seconds": 596.0131409000023,
+      "base_checkpoint_sha256": "7754e4dd15d4b4404f5bfb0775e997e4ad7f94955a9651bc3ec85cf1892e20e4",
+      "history_csv": "results/next_research_phase/entropy_attention/histories/iea_g4_detached_seed42.csv"
+    },
+    "43": {
+      "checkpoint": "results/next_research_phase/entropy_attention/checkpoints/iea_g4_detached_seed43/best_validation.pt",
+      "checkpoint_sha256": "e88153dd99232e032bb75f56694131795391f4a40e15a1a9a93f0f8791e80112",
+      "bytes": 5603675,
+      "best_epoch": 20,
+      "best_validation_macro_f1": 0.6986184971945091,
+      "training_seconds": 589.3778562999942,
+      "base_checkpoint_sha256": "37e5e6d018248a62d8db7a75ec4ffaad60f29a76f3bdbb0d6a348c6100568434",
+      "history_csv": "results/next_research_phase/entropy_attention/histories/iea_g4_detached_seed43.csv"
+    },
+    "44": {
+      "checkpoint": "results/next_research_phase/entropy_attention/checkpoints/iea_g4_detached_seed44/best_validation.pt",
+      "checkpoint_sha256": "5ba9ba9c8534e0fa065be29a99f389036e0aaf3785169dc9b4f52caaee47f47e",
+      "bytes": 5603675,
+      "best_epoch": 15,
+      "best_validation_macro_f1": 0.7058968450647074,
+      "training_seconds": 580.9957267999998,
+      "base_checkpoint_sha256": "571d11aeb631be15ae07c12a606eab1eb2d2ac4de8438da5a41b4455edfec18e",
+      "history_csv": "results/next_research_phase/entropy_attention/histories/iea_g4_detached_seed44.csv"
+    }
+  },
+  "test_evaluation": {
+    "classification": "results/next_research_phase/entropy_attention/predictions/full_test_classification.csv",
+    "predictions": "results/next_research_phase/entropy_attention/predictions/full_test_predictions.csv",
+    "attention": "results/next_research_phase/entropy_attention/predictions/full_test_attention_localization.csv",
+    "gate_diagnostics": "results/next_research_phase/entropy_attention/predictions/full_test_gate_diagnostics.csv",
+    "images_per_seed": 1114,
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "thresholds_frozen_validation_before_test": true,
+    "threshold_manifest": "results/next_research_phase/entropy_attention/configs/validation_thresholds_seed{42,43,44}.json"
+  },
+  "explanations": {
+    "fixed_ids": [
+      "Persian_269",
+      "Bengal_38",
+      "english_cocker_spaniel_5",
+      "boxer_43",
+      "beagle_140"
+    ],
+    "methods": [
+      "SS-Grad-CAM",
+      "HiResCAM"
+    ],
+    "sample_count": 5,
+    "arrays": "results/next_research_phase/entropy_attention/explanations/",
+    "attention_maps": "results/next_research_phase/entropy_attention/attention_maps/",
+    "faithfulness_rows": 20,
+    "faithfulness_points": 740,
+    "full_test_faithfulness": false
+  },
+  "six_model_table": "results/next_research_phase/entropy_attention/tables/six_model_master_comparison.csv",
+  "report_markdown": "results/next_research_phase/reports/complete_research_report.md",
+  "report_pdf": "results/next_research_phase/reports/final_six_model_comparison.pdf",
+  "limitations": [
+    "Validation baseline entropy did not support the hypothesized higher background-query entropy.",
+    "Pilot sensitivity and differentiable-gate ablation only ran two epochs.",
+    "No other model family has three-seed re-evaluation in this phase.",
+    "Localization used full test split; explanation and faithfulness used five fixed images.",
+    "CUDA, GPU memory and MAC/FLOP profiling unavailable.",
+    "No advisor transcript was available in the archived project files."
+  ],
+  "source_correspondence": "No advisor transcript is included in the project archive; the implementation follows the documented mathematical specification."
+}

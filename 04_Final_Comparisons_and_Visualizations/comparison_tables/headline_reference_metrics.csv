@@ -1,0 +1,6 @@
+model,accuracy,attention_iou,ss_gradcam_iou,provenance_note
+Ordinary D2 Baseline,0.6984,0.3879,0.1333,"Headline comparison values; source fixed-five localization table reports attention 0.3039 and SS-Grad-CAM Cat/Dog target means 0.2059/0.0504; metric protocol differs or provenance unresolved"
+Fixed Mask-Guided D2,0.6750,0.4064,0.2164,"Headline comparison values; exact matching source row not identified in current consolidated table"
+KL-Alignment D2 lambda=0.40,0.6777,0.5070,0.1642,"Headline comparison values; source fixed-five localization table reports attention 0.4979 and SS-Grad-CAM Cat/Dog target means 0.2637/0.0663"
+SM-ViT-Inspired D2,0.7172,0.5028,0.1714,"Headline comparison values; source fixed-five localization table reports attention 0.3063 and SS-Grad-CAM Cat/Dog target means 0.1651/0.0598"
+Multi-Task D2 lambda_seg=1.0,0.7235,0.4016,0.0780,"Headline comparison values; source fixed-five localization table reports attention 0.0698 and SS-Grad-CAM Cat/Dog target means 0.4311/0.0000"

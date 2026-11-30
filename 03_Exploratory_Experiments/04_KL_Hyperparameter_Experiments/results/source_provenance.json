@@ -1,0 +1,62 @@
+[
+  {
+    "source_path": "phase1/masking/dataset.py",
+    "snapshot": "config\\source\\dataset.py",
+    "sha256": "5b712488c89a95695af676c9eb7ddda0f0966f445d630ded7cdd8ff55b473ed6",
+    "bytes": 15438
+  },
+  {
+    "source_path": "phase1/masking/model.py",
+    "snapshot": "config\\source\\model.py",
+    "sha256": "cd6a959e28047a4112662b93490e0ff599291abaaf965fbfe8413850b1bf1775",
+    "bytes": 26259
+  },
+  {
+    "source_path": "phase1/masking/gradcam.py",
+    "snapshot": "config\\source\\gradcam.py",
+    "sha256": "c89a1a87e8bda5520b841fe69d403742c20c3b59cd2f236b9b5621485569c260",
+    "bytes": 25085
+  },
+  {
+    "source_path": "phase1/masking/experiment_a_matrix_alignment.py",
+    "snapshot": "config\\source\\experiment_a_matrix_alignment.py",
+    "sha256": "30f7db46318f35232fe983c8a41c62ea04c1e8bf9442a68fe9b7d558788a0cb3",
+    "bytes": 48957
+  },
+  {
+    "source_path": "phase1/masking/train_experiment_b.py",
+    "snapshot": "config\\source\\train_experiment_b.py",
+    "sha256": "7acf6a896eb03bb4038852524bdd95ec62e0cbd9518c24f1145d906258a04a9b",
+    "bytes": 8454
+  },
+  {
+    "source_path": "phase1/masking/evaluate_experiment_b_sweep.py",
+    "snapshot": "config\\source\\evaluate_experiment_b_sweep.py",
+    "sha256": "75e1705464aba0a71288e846f0ecaac7f3b291fe64a9a0fddb3c47094433f45d",
+    "bytes": 10191
+  },
+  {
+    "source_path": "phase1/masking/run_experiment_b_remedies.py",
+    "snapshot": "config\\source\\run_experiment_b_remedies.py",
+    "sha256": "fc249efdbe6d38cb9e8846f7247a70f7aeaf4c57909a3ad1f764897f194473b9",
+    "bytes": 8952
+  },
+  {
+    "source_path": "phase1/masking/experiment_b_explanations.py",
+    "snapshot": "config\\source\\experiment_b_explanations.py",
+    "sha256": "b9de3c885f78a8d811bac3b61e644884d003b10e60e21833620e84bd021fe717",
+    "bytes": 12709
+  },
+  {
+    "source_path": "phase1/masking/make_experiment_b_figures.py",
+    "snapshot": "config\\source\\make_experiment_b_figures.py",
+    "sha256": "fabfd31ce53990eb3dc510b5402a437f9b625fcd5d0a0d923ee4f499c70fecac",
+    "bytes": 12305
+  },
+  {
+    "source_path": "phase1/masking/build_experiment_b_pdf.py",
+    "snapshot": "config\\source\\build_experiment_b_pdf.py",
+    "sha256": "d865944f5384fc09d72f81abf8025e6c54ca499a1505e578d921692285cdeb24",
+    "bytes": 2899
+  }
+]

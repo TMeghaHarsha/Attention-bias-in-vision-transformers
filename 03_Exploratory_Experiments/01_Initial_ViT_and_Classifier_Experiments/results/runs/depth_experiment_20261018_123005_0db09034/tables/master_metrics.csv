@@ -1,0 +1,292 @@
+metric_family,configuration,depth,condition,metric,mean,std,n,detail
+classification,depth2_baseline,2,baseline,accuracy,0.7186654643823264,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,precision_macro,0.6789464697344831,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,recall_macro,0.62437323839193,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,macro_f1,0.6308066581306018,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,cat_precision,0.6153846153846154,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,cat_recall,0.35555555555555557,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,cat_f1,0.4507042253521127,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,dog_precision,0.7425083240843507,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,dog_recall,0.8931909212283045,,1109,best_validation_checkpoint
+classification,depth2_baseline,2,baseline,dog_f1,0.8109090909090909,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,accuracy,0.6844003606853021,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,precision_macro,0.6245115580783153,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,recall_macro,0.5449061711912179,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,macro_f1,0.516909114443316,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,cat_precision,0.5520833333333334,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,cat_recall,0.14722222222222223,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,cat_f1,0.2324561403508772,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,dog_precision,0.6969397828232972,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,dog_recall,0.9425901201602136,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_uniform,dog_f1,0.8013620885357549,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,accuracy,0.6871055004508566,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,precision_macro,0.6507990314769976,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,recall_macro,0.5346461949265687,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,macro_f1,0.4894763863774757,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,cat_precision,0.6101694915254238,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,cat_recall,0.1,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,cat_f1,0.1718377088305489,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,dog_precision,0.6914285714285714,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,dog_recall,0.9692923898531375,,1109,best_validation_checkpoint
+classification,depth2_masked,2,masked_trimap,dog_f1,0.8071150639244025,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,accuracy,0.7204688908926962,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,precision_macro,0.6770443875373453,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,recall_macro,0.6538403055926421,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,macro_f1,0.6608415478229301,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,cat_precision,0.5880281690140845,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,cat_recall,0.4638888888888889,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,cat_f1,0.5186335403726708,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,dog_precision,0.7660606060606061,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,dog_recall,0.8437917222963952,,1109,best_validation_checkpoint
+classification,depth3_baseline,3,baseline,dog_f1,0.8030495552731893,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,accuracy,0.6690712353471596,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,precision_macro,0.6033895502645502,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,recall_macro,0.5811656282450675,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,macro_f1,0.5829310406664856,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,cat_precision,0.4857142857142857,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,cat_recall,0.33055555555555555,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,cat_f1,0.3933884297520661,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,dog_precision,0.7210648148148148,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,dog_recall,0.8317757009345794,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_uniform,dog_f1,0.7724736515809052,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,accuracy,0.7024346257889991,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,precision_macro,0.6518437247780469,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,recall_macro,0.6116358848835485,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,macro_f1,0.6164865612581949,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,cat_precision,0.5669642857142857,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,cat_recall,0.3527777777777778,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,cat_f1,0.4349315068493151,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,dog_precision,0.7367231638418079,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,dog_recall,0.8704939919893191,,1109,best_validation_checkpoint
+classification,depth3_masked,3,masked_trimap,dog_f1,0.7980416156670747,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,accuracy,0.6952209197475203,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,precision_macro,0.6405793025871767,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,recall_macro,0.6019674380655688,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,macro_f1,0.6054460864805692,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,cat_precision,0.55,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,cat_recall,0.33611111111111114,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,cat_f1,0.41724137931034483,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,dog_precision,0.7311586051743532,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,dog_recall,0.8678237650200267,,1109,best_validation_checkpoint
+classification,depth4_baseline,4,baseline,dog_f1,0.7936507936507936,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,accuracy,0.6744815148782687,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,precision_macro,0.6053371251863714,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,recall_macro,0.5707443257676903,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,macro_f1,0.5683014855814384,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,cat_precision,0.49748743718592964,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,cat_recall,0.275,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,cat_f1,0.3542039355992844,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,dog_precision,0.7131868131868132,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,dog_recall,0.8664886515353805,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_uniform,dog_f1,0.7823990355635925,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,accuracy,0.6952209197475203,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,precision_macro,0.6426468651211802,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,recall_macro,0.5803274736685952,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,macro_f1,0.5754711425206125,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,cat_precision,0.56875,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,cat_recall,0.25277777777777777,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,cat_f1,0.35,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,dog_precision,0.7165437302423604,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,dog_recall,0.9078771695594126,,1109,best_validation_checkpoint
+classification,depth4_masked,4,masked_trimap,dog_f1,0.800942285041225,,1109,best_validation_checkpoint
+attention,depth2_baseline,2,baseline,attention_foreground_ratio,0.3635430680730313,0.19893821776745865,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_baseline,2,baseline,attention_foreground_ratio,0.32670951369376516,0.16988493251243517,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_baseline,2,baseline,attention_foreground_ratio,0.34360906782856526,0.18824762681620064,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_baseline,2,baseline,attention_foreground_ratio,0.3032984471723899,0.17436549716487504,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.31249576137193175,0.1666479595966232,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.31274519961870034,0.1665309212762975,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.3229217872352658,0.1677336117570966,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.32339890222451695,0.1685200674354079,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.31249576137193175,0.1666479595966232,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.31274519961870034,0.1665309212762975,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.31339244362366947,0.1660960493036439,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.3274652692191081,0.16994114221136894,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.2934649954195234,0.16801310148349072,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.33904021647533766,0.18057965352959754,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.3127932491379216,0.1790791055049887,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.29526735666887155,0.17250082793529675,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.33795832202167164,0.22912717688335602,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_foreground_ratio,0.31175736366507734,0.17523261004078508,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3518979435632167,0.18915861566477313,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.34230427664202795,0.17663950123651465,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3314516291421267,0.18071636670289898,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3766122223471602,0.208449574300622,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3074821714557454,0.18038454712099078,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3290010487822764,0.17947394132298278,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.3518979435632167,0.18915861566477313,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.34230427664202795,0.17663950123651465,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.33678522337408945,0.18233089671045105,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.37573100851942887,0.20753732308833162,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.32504601207579226,0.18305446632294786,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.3286476939330826,0.1802595443564168,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.3458941401139574,0.18205101438963836,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.350004042597176,0.1810094451130592,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.38157346797234637,0.22647592000713088,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.31483670818549886,0.16657290290557378,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.3303048970974832,0.18722427668789063,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.3173852205030138,0.17067542254476453,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.3475141830572634,0.18666747867486486,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_foreground_ratio,0.3478801273093773,0.18373012723384521,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.29982844813157333,0.166604720683394,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3064672235525315,0.16733571264767141,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3426544302406157,0.1738477707186194,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3057455421890283,0.17559689712041673,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3154134695229304,0.17290386660635684,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.32864148427164275,0.17233267636005353,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3420639539040832,0.175154564906432,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3449943105364078,0.18034269182457557,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_foreground_ratio,0.3017726861460377,0.16739004910280458,1109,"{""layer"": 4, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.29982844813157333,0.166604720683394,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.3064672235525315,0.16733571264767141,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.3404052746542593,0.17369138565798758,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.2965022368848189,0.17322278596714213,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.3103326843663291,0.17161156993156307,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.327133144544095,0.1724937437407307,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.334936737265969,0.17459479101048495,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.3261918877606877,0.175905279980634,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_foreground_ratio,0.6953249793675589,0.1367735678620347,1109,"{""layer"": 4, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_baseline,2,baseline,attention_iou_at_mean,0.25168848279371,0.16701901459340768,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_baseline,2,baseline,attention_iou_at_mean,0.26294616296708545,0.17713055980347814,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_baseline,2,baseline,attention_iou_at_mean,0.24193047127814654,0.16758973384646397,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_baseline,2,baseline,attention_iou_at_mean,0.22564454854181556,0.17609430465425446,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.2643129087799498,0.19806618922733882,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.26323996909773617,0.19569270069427563,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.280630353491958,0.19389793379221376,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.2611572285176798,0.19110556326938524,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.2643129087799498,0.19806618922733882,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.26323996909773617,0.19569270069427563,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.25556467527033294,0.18289478271007245,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.26580252700965123,0.1907984956073101,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth2_masked,2,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.17314834813557053,0.16786190157909592,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.25136503425458173,0.17202152748579538,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.2406829926197903,0.1837416356394838,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.18797568602838455,0.1329203070099245,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.2391318292354972,0.20762978647654756,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_baseline,3,baseline,attention_iou_at_mean,0.22889136701276702,0.15458605497117806,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2591661900691504,0.17657597162442337,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2730096106326454,0.17467981430594937,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.27992144158295257,0.19903721678686945,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2588823978422056,0.17116858643605737,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2516320104875302,0.2035905753847187,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.27238651151663146,0.16711481326755243,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.2591661900691504,0.17657597162442337,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.2730096106326454,0.17467981430594937,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.28687165794365455,0.19918000284495493,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.2585276542056168,0.17069449823816063,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.2906774825187101,0.20758015036043678,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.25444303953746455,0.15848022247335547,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth3_masked,3,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.2534820041948419,0.16681166041707002,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.26328962734216244,0.16593000331895782,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.24330860882697306,0.1688164830175693,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.2493636871627123,0.17759952834172332,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.23686122306930912,0.1656507277192907,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.2619590936986684,0.1625643914235201,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.26526540015047945,0.18032848434093993,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_baseline,4,baseline,attention_iou_at_mean,0.25020174594082206,0.15931241613348607,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.205242921951215,0.14616018436993367,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2719808679773238,0.1905929010193265,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.28814153877258547,0.19467041114542571,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.23224315269352316,0.2032081150420924,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2621694996046341,0.19650503635737013,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.27826228916495377,0.19514563858562187,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2864309509227727,0.19410430078155988,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2834145981069063,0.19593905168131173,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_uniform,attention_iou_at_mean,0.2950849081367718,0.1484629238530779,1109,"{""layer"": 4, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.205242921951215,0.14616018436993367,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.2719808679773238,0.1905929010193265,1109,"{""layer"": 1, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 1, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.2852116895765468,0.19347749368815054,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.22344758260509395,0.1994525791008024,1109,"{""layer"": 2, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 2, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.2503378485599778,0.1924885708846279,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.27059317283949147,0.19156006563368191,1109,"{""layer"": 3, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 3, ""head"": ""mask_guided"", ""head_index"": 3}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.2723143909725138,0.1922654266131287,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 1}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.2567756375052671,0.18996449431010987,1109,"{""layer"": 4, ""head"": ""learned"", ""head_index"": 2}"
+attention,depth4_masked,4,masked_trimap,attention_iou_at_mean,0.6624633268675506,0.1955684490367818,1109,"{""layer"": 4, ""head"": ""mask_guided"", ""head_index"": 3}"
+rollout,depth2_baseline,2,baseline,rollout_iou_at_mean,0.2676798896089744,0.17395970045512432,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth2_masked,2,masked_uniform,rollout_iou_at_mean,0.26627913505846346,0.20004729714608777,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth2_masked,2,masked_uniform,rollout_iou_at_mean,0.26708751261161434,0.2011826344641466,1109,"{""rollout_variant"": ""all""}"
+rollout,depth2_masked,2,masked_uniform,rollout_iou_at_mean,0.19893801620198423,0.10265616489152227,1109,"{""rollout_variant"": ""mask_only""}"
+rollout,depth2_masked,2,masked_trimap,rollout_iou_at_mean,0.26251912615181006,0.19837189356619034,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth2_masked,2,masked_trimap,rollout_iou_at_mean,0.6312215705469616,0.1884581808932259,1109,"{""rollout_variant"": ""all""}"
+rollout,depth2_masked,2,masked_trimap,rollout_iou_at_mean,0.6624635730137963,0.19556856195506173,1109,"{""rollout_variant"": ""mask_only""}"
+rollout,depth3_baseline,3,baseline,rollout_iou_at_mean,0.24988852284981747,0.1643098669863313,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth3_masked,3,masked_uniform,rollout_iou_at_mean,0.27518182334380387,0.17370690791903773,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth3_masked,3,masked_uniform,rollout_iou_at_mean,0.2773113085331293,0.17775313207867002,1109,"{""rollout_variant"": ""all""}"
+rollout,depth3_masked,3,masked_uniform,rollout_iou_at_mean,0.20364290386388467,0.1065552695507347,1109,"{""rollout_variant"": ""mask_only""}"
+rollout,depth3_masked,3,masked_trimap,rollout_iou_at_mean,0.27705733026896157,0.1737926945445561,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth3_masked,3,masked_trimap,rollout_iou_at_mean,0.5755545683833937,0.17829571736263233,1109,"{""rollout_variant"": ""all""}"
+rollout,depth3_masked,3,masked_trimap,rollout_iou_at_mean,0.6624643177894178,0.19556892981724633,1109,"{""rollout_variant"": ""mask_only""}"
+rollout,depth4_baseline,4,baseline,rollout_iou_at_mean,0.2693705595666583,0.16848372113493795,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth4_masked,4,masked_uniform,rollout_iou_at_mean,0.27663696640405894,0.1967631866557704,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth4_masked,4,masked_uniform,rollout_iou_at_mean,0.27816189979798395,0.19832752440447457,1109,"{""rollout_variant"": ""all""}"
+rollout,depth4_masked,4,masked_uniform,rollout_iou_at_mean,0.21696339457202798,0.11444325907331078,1109,"{""rollout_variant"": ""mask_only""}"
+rollout,depth4_masked,4,masked_trimap,rollout_iou_at_mean,0.2644731863061157,0.19302258614497525,1109,"{""rollout_variant"": ""learned""}"
+rollout,depth4_masked,4,masked_trimap,rollout_iou_at_mean,0.6470187027600436,0.18909598442749606,1109,"{""rollout_variant"": ""all""}"
+rollout,depth4_masked,4,masked_trimap,rollout_iou_at_mean,0.6624641823933366,0.19556913712238755,1109,"{""rollout_variant"": ""mask_only""}"
+explanation,depth2_baseline,2,baseline,explanation_iou_at_mean,0.2261974340463255,0.16319970637023817,1109,"{""method"": ""pre_value""}"
+explanation,depth2_baseline,2,baseline,explanation_iou_at_mean,0.20689306671962374,0.14655799642489456,1109,"{""method"": ""post_attention""}"
+explanation,depth2_baseline,2,baseline,explanation_iou_at_mean,0.20773204148813185,0.14141686423390068,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth2_baseline,2,baseline,explanation_iou_at_mean,0.175936761020853,0.061078038173288926,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth2_masked,2,masked_uniform,explanation_iou_at_mean,0.2252865221888005,0.17724842244016245,1109,"{""method"": ""pre_value""}"
+explanation,depth2_masked,2,masked_uniform,explanation_iou_at_mean,0.19219525092168213,0.16232727228017857,1109,"{""method"": ""post_attention""}"
+explanation,depth2_masked,2,masked_uniform,explanation_iou_at_mean,0.2091835758193542,0.16080599179996535,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth2_masked,2,masked_uniform,explanation_iou_at_mean,0.17507283522301934,0.0641018541024313,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth2_masked,2,masked_trimap,explanation_iou_at_mean,0.19540056568496922,0.17367259745489685,1109,"{""method"": ""pre_value""}"
+explanation,depth2_masked,2,masked_trimap,explanation_iou_at_mean,0.19718702764708035,0.17057907478009066,1109,"{""method"": ""post_attention""}"
+explanation,depth2_masked,2,masked_trimap,explanation_iou_at_mean,0.2045972800774769,0.16627402713648456,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth2_masked,2,masked_trimap,explanation_iou_at_mean,0.19121486734807347,0.0591199007535668,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth3_baseline,3,baseline,explanation_iou_at_mean,0.2194637235898215,0.15666793801475337,1109,"{""method"": ""pre_value""}"
+explanation,depth3_baseline,3,baseline,explanation_iou_at_mean,0.2304723984923945,0.1319677348135837,1109,"{""method"": ""post_attention""}"
+explanation,depth3_baseline,3,baseline,explanation_iou_at_mean,0.21922611684987234,0.13751107038047117,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth3_baseline,3,baseline,explanation_iou_at_mean,0.1753928615839543,0.06194698741544787,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth3_masked,3,masked_uniform,explanation_iou_at_mean,0.2568737746878978,0.19117819046118156,1109,"{""method"": ""pre_value""}"
+explanation,depth3_masked,3,masked_uniform,explanation_iou_at_mean,0.19589711623055547,0.17246485603465003,1109,"{""method"": ""post_attention""}"
+explanation,depth3_masked,3,masked_uniform,explanation_iou_at_mean,0.21004539577466275,0.12637621573874594,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth3_masked,3,masked_uniform,explanation_iou_at_mean,0.1738854693853763,0.061467640906914874,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth3_masked,3,masked_trimap,explanation_iou_at_mean,0.2564496814206198,0.19216938611696732,1109,"{""method"": ""pre_value""}"
+explanation,depth3_masked,3,masked_trimap,explanation_iou_at_mean,0.20410451545768632,0.16974022848658776,1109,"{""method"": ""post_attention""}"
+explanation,depth3_masked,3,masked_trimap,explanation_iou_at_mean,0.2156439567716531,0.12838997105026578,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth3_masked,3,masked_trimap,explanation_iou_at_mean,0.21148331284177713,0.05924083164594335,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth4_baseline,4,baseline,explanation_iou_at_mean,0.22648834200470178,0.18275072426285682,1109,"{""method"": ""pre_value""}"
+explanation,depth4_baseline,4,baseline,explanation_iou_at_mean,0.2056032514885492,0.13901048983323455,1109,"{""method"": ""post_attention""}"
+explanation,depth4_baseline,4,baseline,explanation_iou_at_mean,0.22156840076750814,0.16341700646737606,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth4_baseline,4,baseline,explanation_iou_at_mean,0.17637111515828624,0.06060558578433273,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth4_masked,4,masked_uniform,explanation_iou_at_mean,0.2502592040571032,0.19658841641020428,1109,"{""method"": ""pre_value""}"
+explanation,depth4_masked,4,masked_uniform,explanation_iou_at_mean,0.19474635175518643,0.16964020008573996,1109,"{""method"": ""post_attention""}"
+explanation,depth4_masked,4,masked_uniform,explanation_iou_at_mean,0.20293388271012275,0.13801331404050757,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth4_masked,4,masked_uniform,explanation_iou_at_mean,0.1730400702228196,0.06310933440675304,1109,"{""method"": ""integrated_gradients_positive""}"
+explanation,depth4_masked,4,masked_trimap,explanation_iou_at_mean,0.2513061466549798,0.19490282439781262,1109,"{""method"": ""pre_value""}"
+explanation,depth4_masked,4,masked_trimap,explanation_iou_at_mean,0.20381917086831125,0.16897541594034454,1109,"{""method"": ""post_attention""}"
+explanation,depth4_masked,4,masked_trimap,explanation_iou_at_mean,0.22099486341779492,0.14523202014599904,1109,"{""method"": ""pre_layer_attention""}"
+explanation,depth4_masked,4,masked_trimap,explanation_iou_at_mean,0.20624604379610928,0.05872185517623738,1109,"{""method"": ""integrated_gradients_positive""}"
